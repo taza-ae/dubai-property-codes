@@ -1,0 +1,171 @@
+{
+  "name": "dubai-property-codes",
+  "title": "Dubai property codes: DLD code lists in English and Arabic, with file schemas",
+  "homepage": "https://github.com/taza-ae/dubai-property-codes",
+  "licenses": [
+    {
+      "name": "Dubai Open Data Licence",
+      "path": "https://data.dubai/",
+      "title": "Open Data Licence of the Dubai Data portal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dubai Land Department open data on the Dubai Data portal",
+      "path": "https://data.dubai/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "trans-group",
+      "path": "codes/trans_group.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "procedure",
+      "path": "codes/procedure.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "property-type",
+      "path": "codes/property_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "property-sub-type",
+      "path": "codes/property_sub_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "property-usage",
+      "path": "codes/property_usage.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "reg-type",
+      "path": "codes/reg_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "rooms",
+      "path": "codes/rooms.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "land-type",
+      "path": "codes/land_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "parking-allocation-type",
+      "path": "codes/parking_allocation_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "contract-reg-type",
+      "path": "codes/contract_reg_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "ejari-bus-property-type",
+      "path": "codes/ejari_bus_property_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "ejari-property-type",
+      "path": "codes/ejari_property_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "ejari-property-sub-type",
+      "path": "codes/ejari_property_sub_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "tenant-type",
+      "path": "codes/tenant_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "project-status",
+      "path": "codes/project_status.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "project-classification",
+      "path": "codes/project_classification.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "project-type",
+      "path": "codes/project_type.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "zoning-authority",
+      "path": "codes/zoning_authority.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "valuation-status",
+      "path": "codes/valuation_status.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "service-category",
+      "path": "codes/service_category.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "service-charge-usage",
+      "path": "codes/service_charge_usage.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "dm-building-usage",
+      "path": "codes/dm_building_usage.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "has-parking",
+      "path": "codes/has_parking.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "is-free-hold",
+      "path": "codes/is_free_hold.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    }
+  ]
+}

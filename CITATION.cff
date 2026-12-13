@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes. If you use these lists in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai property codes: DLD code lists in English and Arabic, with file schemas"
+abstract: >-
+  Every code list of the Dubai Land Department open data files (transaction groups and procedures, property types and
+  sub-types, Ejari property types and sub-types, usages, rooms, land types, project status, service-charge categories
+  and more) with ids, English and Arabic labels exactly as published, row counts and first and last year seen, plus a
+  Frictionless Table Schema for each DLD file so a fresh download can be validated. Arranged by Taza from Dubai Land
+  Department and Dubai Municipality open data on the Dubai Data portal.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-13"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-property-codes"
+license-url: "https://data.dubai/"
+keywords:
+  - Dubai
+  - Dubai Land Department
+  - DLD
+  - Ejari
+  - code lists
+  - Arabic
+  - real estate
+  - open data
+  - Frictionless Table Schema
