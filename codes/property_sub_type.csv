@@ -1,0 +1,87 @@
+id,name_en,name_ar,registers,rows_transactions,rows_units,rows_buildings,rows_land_registry,rows_valuation,first_seen,last_seen,note
+1,Land,أرض,buildings;land_registry;valuation,,,1,4640,845,2011,2026,
+2,Building,مبنى,transactions;units;buildings;land_registry;valuation,277,3,33541,4,79,2008,2026,
+3,Unit,وحدة,transactions;units;land_registry;valuation,2,3,,352,125,2009,2025,
+4,Villa,فيلا,transactions;buildings;land_registry;valuation,158541,,225868,3057,3792,2007,2026,
+5,Petrol Station,محطة بترول,land_registry;valuation,,,,101,113,2004,2026,
+6,Labor Camp,سكن عمال,land_registry;valuation,,,,697,752,2004,2026,
+7,Mosque,مسجد,land_registry;valuation,,,,667,7,2010,2025,same English label under 2 ids
+8,Grave Yard,مقبرة,land_registry,,,,10,,,,
+9,Hospital,مستشفى,land_registry;valuation,,,,110,92,2013,2026,same English label under 2 ids
+10,School,مدرسة,land_registry;valuation,,,,198,237,2004,2026,
+11,Warehouse,مخازن او مستودعات,land_registry;valuation,,,,143,143,2004,2026,same English label under 3 ids
+12,Workshop,كراج او ورش الصيانة,land_registry;valuation,,,,30,15,2008,2026,same English label under 2 ids
+13,Clinic,عيادة,land_registry;valuation,,,,57,123,2012,2026,same English label under 2 ids
+14,Consulate,قنصلية,land_registry;valuation,,,,18,10,2013,2024,
+15,General Authority,هيئة عامة,land_registry;valuation,,,,77,63,2007,2026,
+16,Sports Club,نادي رياضي,land_registry;valuation,,,,466,404,2008,2026,
+17,Shopping Mall,مركز تسوق,land_registry;valuation,,,,19,62,2007,2026,
+18,Parking,مواقف,transactions;units;land_registry;valuation,4,1690,,57,141,2008,2026,
+19,Exhbition Center,معارض تجارية,land_registry;valuation,,,,28,67,2004,2026,
+20,Horse Estabal,اسطبلات خيول,land_registry,,,,67,,,,
+21,Railway Station,محطة قطار,land_registry;valuation,,,,93,90,2010,2026,
+22,Embassy,سفارة,land_registry;valuation,,,,9,8,2012,2026,
+23,Shop,محل,transactions;units;land_registry;valuation,18617,47619,,71,1056,2003,2026,
+25,Funeral Gathering,مأتم,land_registry;valuation,,,,6,8,2014,2025,
+26,Electricity Station,محول كهرباء,land_registry;valuation,,,,4696,217,2010,2026,
+27,Cooling Station,محطة تبريد,land_registry;valuation,,,,17,7,2008,2026,
+28,Airport,مطار,land_registry;valuation,,,,4339,211,2011,2026,
+29,Bus station & drivers residenc,محطة حافلات وسكن سائقين,land_registry;valuation,,,,15,10,2009,2025,
+30,Organizations,مؤسسة,land_registry;valuation,,,,45,88,2007,2026,
+31,Hotel,فندق,land_registry;valuation,,,,29,80,2007,2026,same English label under 2 ids
+32,General Services,خدمات عامة,land_registry;valuation,,,,2366,75,2008,2026,
+33,Amusement Park,حديقة ملاهي,land_registry;valuation,,,,18,7,2016,2026,
+34,General Use,متعددة الإستخدامات,land_registry;valuation,,,,3736,752,2002,2026,
+35,Rest Area,مجمع إستراحات,land_registry;valuation,,,,23,10,2012,2024,
+36,Horse Riding Center,مركز الفروسية,land_registry,,,,1,,,,
+37,Health Club,نادي صحي,land_registry;valuation,,,,6,8,2011,2024,
+38,Residential Flats,سكني (شقق),land_registry;valuation,,,,2408,1307,2003,2026,
+39,Car Services,محطة خدمة سيارات,land_registry;valuation,,,,5,4,2012,2024,
+40,Plants shop,مشتل,land_registry;valuation,,,,44,58,2009,2024,
+41,Government Housing,سكن حكومي,land_registry;valuation,,,,6395,519,2003,2026,
+42,Office,مكتب,transactions;units;valuation,75867,53729,,,4845,2006,2026,
+43,Show Rooms,غرف عرض,transactions;units;land_registry,75,479,,1,,2009,2026,
+44,Gymnasium,جمانيزيوم,transactions;units;valuation,29,185,,,3,2009,2026,
+60,Flat,شقه سكنيه,transactions;units;valuation,1172156,1101144,,,17959,2003,2026,
+61,Commercial,تجارية,land_registry;valuation,,,,137,10,2026,2026,same English label under 2 ids
+62,Commercial,تجارية,land_registry;valuation,,,,44891,23777,2002,2026,same English label under 2 ids
+63,Residential,سكنية,land_registry;valuation,,,,104764,21166,2000,2026,
+64,Agricultural,زراعية,land_registry;valuation,,,,1389,704,2003,2026,
+65,Industrial,صناعية,land_registry;valuation,,,,7733,5052,2002,2026,
+66,Sized Partition,تقسيم حجمى,transactions;units;valuation,42,54,,,7,2010,2026,
+67,Hotel,فندق,transactions;units;valuation,48,290,,,12,2009,2026,same English label under 2 ids
+68,Store,مخزن,transactions;units,320,7899,,,,2008,2026,
+69,Workshop,ورشة,transactions;units;valuation,567,1040,,,14,2009,2026,same English label under 2 ids
+70,Warehouse,مستودع,transactions;units;valuation,172,6062,,,42,2012,2026,same English label under 3 ids
+71,Clinic,عيادة,transactions;units;land_registry;valuation,70,340,,1,10,2014,2026,same English label under 2 ids
+72,Hospital,مستشفى,units,,3,,,,2014,2019,same English label under 2 ids
+73,Opera House,دار أوبرا,units,,1,,,,2019,2019,
+74,Kiosk,كشك,units,,730,,,,2013,2026,
+75,Stacked Townhouses,منازل متلاصقة,transactions;units;valuation,535,222,,,3,2016,2026,
+76,اسطبلات ومدرسة لركوب الخيل,اسطبلات ومدرسة لركوب الخيل,land_registry;valuation,,,,4,9,2016,2026,English label is in Arabic script
+77,Government Organizations,مؤسسات حكومية ,land_registry;valuation,,,,41,22,2019,2026,Arabic label has leading or trailing spaces
+78,Museums,متاحف,land_registry,,,,97,,,,
+79,BANK,بنك,land_registry;valuation,,,,3,16,2013,2026,
+80,مبنى ثقافي ,مبنى ثقافي ,land_registry;valuation,,,,7,2,2023,2023,English label is in Arabic script; English label has leading or trailing spaces; Arabic label has leading or trailing spaces
+81,مجلس ,مجلس ,land_registry;valuation,,,,5,3,2023,2024,English label is in Arabic script; English label has leading or trailing spaces; Arabic label has leading or trailing spaces
+82,المباني التاريخية و الانشطة المتعلقة ,المباني التاريخية و الانشطة المتعلقة ,land_registry;valuation,,,,54,2,2024,2026,English label is in Arabic script; English label has leading or trailing spaces; Arabic label has leading or trailing spaces
+100,Education,تعليمي,units;buildings,,6,65,,,2014,2026,
+101,Hotel Apartment,شقة فندقية,transactions;units;valuation,30161,25073,,,370,2008,2026,
+105,Hospital ,مستشفى,buildings,,,4,,,2017,2023,English label has leading or trailing spaces
+106,Clinic ,عيادة,buildings,,,5,,,2015,2019,English label has leading or trailing spaces
+107,Nursery,حضانة,transactions;units,2,3,,,,2019,2026,id appears with 2 different labels
+107,Nursery,حضانة ,buildings,,,18,,,2014,2023,Arabic label has leading or trailing spaces; id appears with 2 different labels
+108,Warehouse,مستودع  ,buildings,,,5,,,2015,2015,Arabic label has leading or trailing spaces; same English label under 3 ids
+109,Factory,مصنع,buildings,,,196,,,2014,2026,
+110,Multi Store Parcking,موقف متعدد الطواابق,land_registry;valuation,,,,14,9,2015,2026,
+111,Ground Level Parcking,مواقف أرضية,land_registry;valuation,,,,148,147,2016,2026,
+112,Hotel Rooms,غرفة فندقية,transactions;units;valuation,14814,30425,,,384,2012,2026,
+113,CHURCH,كنيسة,land_registry;valuation,,,,4,5,2019,2026,
+114,Mosque,مسجد,units,,1,,,,2019,2019,same English label under 2 ids
+454,Residential / Residential Villa,سكني/فيلا سكنية,land_registry;valuation,,,,24186,19,2018,2026,
+584,Residential / Villas,سكني/فلل,land_registry;valuation,,,,1691,153,2004,2026,
+587,Residential / Attached Villas,سكني / فلل متلاصقة,land_registry;valuation,,,,1929,85,2006,2026,
+589,Commercial / Offices / Residential,تجاري / مكاتب / سكني ,land_registry;valuation,,,,338,68,2003,2026,Arabic label has leading or trailing spaces
+857,hospital/Nursing School,مستشفي /مدرسة تمريض ,land_registry;valuation,,,,3,15,2013,2026,Arabic label has leading or trailing spaces
+859,Residential(villas/attached villas and apartments),سكني (فلل / فلل متلاصقة وشقق سكنية ),land_registry,,,,1,,,,
+,,,transactions;units;land_registry;valuation,354818,1130830,,44676,5647,1416,2026,empty in the file

@@ -1,0 +1,20 @@
+id,name_en,name_ar,registers,rows_oa_service_charges,first_seen,last_seen,note
+1,Services,خدمات,oa_service_charges,21103,2017,2026,
+2,Maintenance,صيانة,oa_service_charges,21141,2017,2026,
+3,Improvement,التطوير والتحسين,oa_service_charges,9365,2017,2026,
+4,Hotel Services,خدمات فندقية,oa_service_charges,588,2018,2026,
+5,Utilities Services,المرافق,oa_service_charges,20528,2017,2026,
+6,Management Services ,خدمات الإدارة,oa_service_charges,20649,2017,2026,English label has leading or trailing spaces
+7,Insurance,تأمين,oa_service_charges,19654,2017,2026,
+8,Master Community ,المجمع الرئيس,oa_service_charges,16622,2017,2026,English label has leading or trailing spaces
+9,Income,الإيرادات,oa_service_charges,8340,2017,2026,
+10,Adjustment,التعديلات,oa_service_charges,1639,2017,2026,
+12,Reserved Fund,الصندوق الاحتياطي,oa_service_charges,20544,2017,2026,
+13,Shared Services,الخدمات المشتركة,oa_service_charges,2426,2018,2026,
+14,Fire Related Provisions,المجتمع الرئيسي,oa_service_charges,28,2019,2026,"the Arabic label reads ""master community"", not fire provisions"
+15,Doubtful Debts,Doubtful Debts,oa_service_charges,4,2024,2024,Arabic label is not in Arabic script
+48540,Unit A/C (Charges),وحدة A / C (الرسوم),oa_service_charges,3694,2017,2026,
+48541,Storage Units,رسوم الخدمات - المخازن,oa_service_charges,78,2022,2026,
+48550,Unit A/C (Sq.Ft),وحدة A / C (قدم مربع),oa_service_charges,15,2019,2019,
+48560,Meter Installation,تركيب متر,oa_service_charges,145,2020,2026,
+48570,Parking,موقف سيارات,oa_service_charges,2546,2019,2026,

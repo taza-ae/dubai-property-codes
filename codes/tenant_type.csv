@@ -1,0 +1,4 @@
+id,name_en,name_ar,registers,rows_rent_contracts,first_seen,last_seen,note
+0,Person,شخص,rent_contracts,3372205,2005,2204,
+1,Authority,جهة,rent_contracts,3136796,2005,2205,
+,,,rent_contracts,4269534,2001,2033,empty in the file

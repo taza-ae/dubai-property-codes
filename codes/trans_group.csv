@@ -1,0 +1,4 @@
+id,name_en,name_ar,registers,rows_transactions,first_seen,last_seen,note
+1,Sales,مبايعات,transactions,1395747,1975,2026,
+2,Mortgages,رهون,transactions,362190,1416,2026,
+3,Gifts,هبات,transactions,69180,1999,2026,

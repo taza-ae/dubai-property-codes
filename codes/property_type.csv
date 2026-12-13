@@ -1,0 +1,7 @@
+id,name_en,name_ar,registers,rows_transactions,rows_units,rows_buildings,rows_land_registry,rows_valuation,first_seen,last_seen,note
+1,Land,أرض,transactions,162571,,,,,1966,2026,id appears with 2 different labels
+1,Land,ارض,land_registry;valuation,,,,267237,64814,2000,2026,id appears with 2 different labels
+2,Building,مبنى,transactions;buildings;valuation,36917,,259703,,2662,1417,2026,
+3,Unit,وحدة,transactions;units;valuation,1313485,2139117,,,24669,2003,2026,
+4,Villa,فيلا,transactions,314144,,,,,1416,2026,
+,,,units,,268714,,,,2013,2026,empty in the file

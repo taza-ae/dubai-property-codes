@@ -1,0 +1,8 @@
+name_en,name_ar,registers,rows_projects,first_seen,last_seen,note
+ACTIVE,فعال,projects,1264,2003,2026,
+CONDITIONAL_ACTIVATING,تفعيل مشروط,projects,10,2006,2024,
+FINISHED,منجز,projects,1701,1998,2025,
+FRIEZED,مجمد,projects,1,2024,2024,
+NOT_STARTED,تحت الانشاء,projects,306,2023,2027,
+PENDING,UNDER_CANCELLATION,projects,1,2017,2017,Arabic label is not in Arabic script; the Arabic column holds an English status
+PENDING,قيد التسجيل,projects,222,2003,2028,

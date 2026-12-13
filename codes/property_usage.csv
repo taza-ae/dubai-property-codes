@@ -1,0 +1,19 @@
+name_en,name_ar,registers,rows_transactions,rows_rent_contracts,first_seen,last_seen,note
+Agricultural,زراعي,transactions,1159,,1994,2026,
+Agriculture,زراعة,rent_contracts,,653,2013,2027,
+Commercial,تجاري,transactions;rent_contracts,192632,3022385,1417,2205,
+Educational facility,منشأه تعليميه,rent_contracts,,1978,2005,2026,
+Health Facility,منشأه صحيه,rent_contracts,,1502,2010,2026,
+Hospitality,ضيافة,transactions,45049,,1998,2026,
+Industrial,صناعي,transactions;rent_contracts,5023,65581,1985,2027,
+Industrial / Commercial,صناعي / تجاري,rent_contracts,,17035,2011,2027,
+Industrial / Commercial / Residential,صناعي /  تجاري / سكني,rent_contracts,,4537,2012,2027,
+Multi Usage,متعدد الاستخدامات,rent_contracts,,21988,2010,2027,
+Multi-Use,متعدد الاستخدامات,transactions,4311,,1996,2026,
+Other,مليون,transactions,49247,,1992,2026,"the Arabic label reads ""million"" (مليون), not ""other"""
+Residential,سكني,transactions;rent_contracts,1522407,7622903,1416,2204,
+Residential / Commercial,سكني / تجاري,transactions;rent_contracts,208,903,1991,2026,
+Storage,تخزين,transactions;rent_contracts,713,3647,2005,2027,
+Tourist origin,منشأه سياحيه,rent_contracts,,2286,2011,2027,
+أخرى,Other,transactions,6368,,2005,2026,"English label is in Arabic script; Arabic label is not in Arabic script; English and Arabic labels are swapped: this is ""Other"" (أخرى)"
+,,rent_contracts,,13137,2007,2026,empty in the file

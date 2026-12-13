@@ -1,0 +1,20 @@
+id,name_en,name_ar,registers,rows_units,rows_buildings,rows_land_registry,first_seen,last_seen,note
+1,Residential,سكنى,units;buildings;land_registry,129380,25701,62511,2008,2026,
+2,Agricultural,زراعى,units;buildings;land_registry,1255,169,1536,2010,2026,
+3,Industrial,صناعى,units;buildings;land_registry,225141,9908,11585,2008,2026,
+4,Commercial,تجارى,units;buildings;land_registry,1559689,184513,149895,2008,2026,
+5,Public Facilities,مرافق عامة,units;buildings;land_registry,29204,3277,7930,2009,2026,
+6,Government Authorities,مؤسسات حكومية,units;buildings;land_registry,48315,10156,5962,2008,2026,
+7,Hospitality,Hospitality,units;buildings;land_registry,7928,71,38,2011,2026,Arabic label is not in Arabic script
+8,Public Facility,Public Facility,units;buildings;land_registry,3,1,703,2024,2024,Arabic label is not in Arabic script
+9,Educational,Educational,units;buildings;land_registry,4,4,30,2025,2026,Arabic label is not in Arabic script
+10,Facilities,Facilities,units;buildings;land_registry,2,1,482,2026,2026,Arabic label is not in Arabic script
+11,Healthcare,Healthcare,land_registry,,,4,,,Arabic label is not in Arabic script
+12,Recreational,Recreational,units;buildings;land_registry,1,64,209,2021,2022,Arabic label is not in Arabic script
+13,Open Space,Open Space,land_registry,,,2886,,,Arabic label is not in Arabic script
+14,Water Body,Water Body,land_registry,,,22,,,Arabic label is not in Arabic script
+15,Utility,Utility,land_registry,,,2251,,,Arabic label is not in Arabic script
+16,Transportation,Transportation,land_registry,,,46,,,Arabic label is not in Arabic script
+17,Transport,Transport,land_registry,,,70,,,Arabic label is not in Arabic script
+18,Future Development,Future Development,land_registry,,,230,,,Arabic label is not in Arabic script
+,,,units;buildings;land_registry,406909,25838,20847,2008,2026,empty in the file

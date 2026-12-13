@@ -1,0 +1,25 @@
+id,name_en,name_ar,registers,rows_oa_service_charges,first_seen,last_seen,note
+1,Residential, سكني,oa_service_charges,86158,2017,2026,Arabic label has leading or trailing spaces
+2,Offices, تجاري,oa_service_charges,15138,2017,2026,Arabic label has leading or trailing spaces
+3,Mixed, مختلط,oa_service_charges,9405,2017,2026,Arabic label has leading or trailing spaces
+4,Retail, التجزئه,oa_service_charges,38967,2017,2026,Arabic label has leading or trailing spaces
+5,Parking,???? ??????,oa_service_charges,749,2021,2026,Arabic label lost to question marks in the file; same English label under 2 ids
+6,Parking,???? ??????,oa_service_charges,10192,2019,2026,Arabic label lost to question marks in the file; same English label under 2 ids
+7,Stores,??????? ????????,oa_service_charges,2219,2019,2026,Arabic label lost to question marks in the file
+8,Clinic,Clinic,oa_service_charges,459,2021,2026,Arabic label is not in Arabic script
+9,Education,Education,oa_service_charges,1032,2021,2026,Arabic label is not in Arabic script
+10,Commercial,تجارى,oa_service_charges,220,2022,2026,
+13,Hospitality,Hospitality,oa_service_charges,1759,2021,2026,Arabic label is not in Arabic script
+14,Public Facility,Public Facility,oa_service_charges,34,2022,2025,Arabic label is not in Arabic script
+15,Educational,Educational,oa_service_charges,42,2019,2026,Arabic label is not in Arabic script
+16,Facilities,Facilities,oa_service_charges,268,2022,2026,Arabic label is not in Arabic script
+17,Healthcare,Healthcare,oa_service_charges,24,2023,2025,Arabic label is not in Arabic script
+18,Recreational,Recreational,oa_service_charges,788,2019,2026,Arabic label is not in Arabic script
+19,Open Space,Open Space,oa_service_charges,16,2023,2026,Arabic label is not in Arabic script
+20,Water Body,Water Body,oa_service_charges,18,2024,2025,Arabic label is not in Arabic script
+22,Transportation,Transportation,oa_service_charges,107,2022,2026,Arabic label is not in Arabic script
+23,Transport,Transport,oa_service_charges,14,2025,2026,Arabic label is not in Arabic script
+24,Future Development,Future Development,oa_service_charges,787,2022,2026,Arabic label is not in Arabic script
+26,Industrial,صناعى,oa_service_charges,399,2022,2026,
+27,Hotel,الفندق,oa_service_charges,171,2019,2026,
+28,Hotel Apartments,الشقق الفندقية,oa_service_charges,143,2023,2026,

@@ -1,0 +1,203 @@
+id,name_en,name_ar,bedrooms,registers,rows_transactions,rows_units,rows_buildings,first_seen,last_seen,note
+-1,,,,units,,3,,2021,2021,empty in the file
+0,NA,غير معرف,,units;buildings,,34028,4755,2008,2026,
+1,1 B/R,غرفة,1,transactions;units;buildings,501394,497141,1348,2004,2026,id appears with 2 different labels
+1,1bed room+Hall,غرفة و صالة,1,units;buildings,,138238,560,2010,2026,id appears with 2 different labels
+2,2 B/R,غرفتان,2,units;buildings,,264392,9463,2008,2026,id appears with 2 different labels
+2,2 bed rooms+hall,غرفتين و صالة,2,units;buildings,,155325,2790,2010,2026,id appears with 2 different labels
+3,3 B/R,ثلاث غرف,3,transactions;units;buildings,188257,69341,58973,2004,2026,id appears with 2 different labels
+3,3 bed rooms+hall,ثلاثة غرفة و صالة,3,units;buildings,,35284,15101,2009,2026,id appears with 2 different labels
+4,4 B/R,أربعة غرف,4,units;buildings,,8600,68396,2008,2026,id appears with 2 different labels
+4,4 bed rooms+hall,اربعة غرف و صالة,4,units;buildings,,2154,17973,2010,2026,id appears with 2 different labels
+5,5 B/R,خمس غرف,5,transactions;units;buildings,7898,1179,24863,2007,2026,id appears with 2 different labels
+5,5 bed rooms+hall,خمسة غرف و صالة,5,units;buildings,,437,10399,2010,2026,id appears with 2 different labels
+6,6 B/R,ست غرف,6,transactions;units;buildings,426,150,6052,2007,2026,id appears with 2 different labels
+6,6 bed rooms+hall,ستة غرف و صالة,6,units;buildings,,583,2621,2010,2026,id appears with 2 different labels
+7,7 B/R,سبع غرف,7,transactions;units;buildings,74,16,923,2007,2026,id appears with 2 different labels
+7,7 bed rooms+hall,سبعة غرف و صالة,7,units;buildings,,180,1013,2011,2026,id appears with 2 different labels
+8,8 B/R,ثمان غرف,8,transactions;units;buildings,5,8,61,2008,2026,id appears with 2 different labels
+8,8 bed rooms+hall,ثمانية غرف و صالة,8,units;buildings,,65,698,2011,2026,id appears with 2 different labels
+9,9 B/R,تسع غرف,9,transactions;units;buildings,7,4,13,2009,2026,id appears with 2 different labels
+9,9 bed rooms+hall,تسعة غرف و صالة,9,units;buildings,,21,341,2011,2026,id appears with 2 different labels
+10,10 B/R,عشرة غرف,10,transactions;units;buildings,3,1,9,2016,2026,id appears with 2 different labels
+10,10 bed rooms+hall,عشرة غرف و صالة,10,units;buildings,,185,429,2011,2026,id appears with 2 different labels
+11,1 B/R + Study,غرفة و مكتب,1,buildings,,,3,2022,2026,id appears with 2 different labels
+11,Studio,أستوديو,0,units;buildings,,78261,32,2010,2026,id appears with 2 different labels; same English label under 2 ids
+12,2 B/R + Study,غرفتان و مكتب,2,buildings,,,3,2015,2026,id appears with 2 different labels
+12,Room in labor Camp,غرفه سكن عمال,,units;buildings,,111091,1,2011,2026,id appears with 2 different labels
+13,3 B/R + Study,ثلاث غرف و مكتب,3,buildings,,,1,2026,2026,id appears with 2 different labels
+13,Warehouse,مستودع,,units;buildings,,20069,12,2010,2026,id appears with 2 different labels
+14,Workshop,ورشه,,units;buildings,,1356,4,2010,2026,
+15,Store cooled,مخزن تبريد,,units;buildings,,161,1,2011,2025,
+17,Shop with a mezzanine,محل مع ميزانين,,units;buildings,,4050,1,2010,2026,
+18,Showroom with mezzanine,معرض مع ميزانين,,units;buildings,,715,20,2010,2026,
+19,College,كليه,,units;buildings,,61,6,2011,2026,
+20,Showroom,معرض,,units;buildings,,4895,109,2010,2026,
+21,Factory,مصنع,,units;buildings,,509,1,2012,2026,
+22,PENTHOUSE,شقة فوق السطح,,units,,596,,2008,2025,id appears with 2 different labels
+22,Parking,موقف,,units;buildings,,1228,10,2011,2026,id appears with 2 different labels
+23,2 + Terrace,2 غرف + تراس,,units,,1,,2016,2016,id appears with 2 different labels
+23,ATM,مساحه صراف آلي,,units,,183,,2011,2023,id appears with 2 different labels
+24,Kiosk,كشك,,units,,4071,,2011,2026,same English label under 2 ids
+25,Machine,مساحه ماكينه بيع,,units,,9,,2011,2020,id appears with 2 different labels
+25,Machine,مساحه ماكينه بيع ,,buildings,,,1,2012,2012,Arabic label has leading or trailing spaces; id appears with 2 different labels
+26,Counter Printing,كاونتر طباعه,,units,,10,,2013,2017,id appears with 2 different labels
+26,Studio,استوديو,0,transactions;units,266223,274336,,2007,2026,id appears with 2 different labels; same English label under 2 ids
+27,Cinema,سينما,,units,,7,,2012,2025,
+28,Food court,ركن المطاعم,,units;buildings,,177,1,2011,2025,
+29,Restaurant,مطعم,,units;buildings,,2369,88,2010,2026,
+30,Coffe shop,مقهى,,units;buildings,,311,16,2010,2026,id appears with 2 different labels
+30,L04,L04,,buildings,,,1,2014,2014,Arabic label is not in Arabic script; id appears with 2 different labels
+31,Pharmacy,صيدلية,,units;buildings,,185,4,2010,2026,
+32,Hall weddings,صالة اعراس,,units,,10,,2012,2024,
+33,Boardroom,قاعة اجتماعات,,units;buildings,,8,1,2012,2022,
+34,Hat Saloon,صالون رجالي,,units;buildings,,98,11,2010,2019,
+35,Duplex,شقة طابقين,,units;buildings,,146,46,2010,2022,
+36,Car wash,مغسلة سيارات,,units,,17,,2011,2021,
+37,Supermarket,سوبر ماركت,,units;buildings,,494,14,2010,2026,
+38,Labor Camp,سكن عمال,,units,,1817,,2011,2026,
+39,Garage,كراج,,units,,2,,2014,2015,
+40,Laundry,مغسلة,,units,,7,,2013,2014,
+42,UP1,UP1,,units,,1,,2020,2020,Arabic label is not in Arabic script
+44,Grocery,بقالة,,units;buildings,,24,1,2013,2015,
+45,Shop,محل,,units,,22329,,2008,2026,same English label under 2 ids
+49,GYM,نادي رياضي,,units,,80,,2008,2020,same English label under 2 ids
+50,5 + Terrace,5 غرف + تراس,,units,,1,,2018,2018,
+58,Office,مكتب,,units,,36208,,2008,2026,same English label under 2 ids
+59,Office + Balcony,مكتب و شرفة,,units;buildings,,1,1,2022,2022,
+60,Squash Court,قاعة السكواش,,buildings,,,2,2025,2025,
+61,Store Room,مخزن,,units,,55,,2008,2020,
+64,Kiosk,كشك,,units,,194,,2015,2020,same English label under 2 ids
+65,Single Room,غرفة مستقلة,,transactions;units,790,41222,,2008,2025,
+68,Hotel,فندق,,units,,17,,2010,2020,same English label under 2 ids
+70,,,,units;buildings,,3,1,2025,2025,empty in the file
+75,,,,buildings,,,2,2025,2025,empty in the file
+78,,,,buildings,,,1,2018,2018,empty in the file
+82,,,,buildings,,,1,2021,2021,empty in the file
+84,,,,buildings,,,1,2025,2025,empty in the file
+94,,,,buildings,,,1,2013,2013,empty in the file
+95,,,,buildings,,,2,2018,2025,empty in the file
+99,,,,buildings,,,1,2019,2019,empty in the file
+101,,,,buildings,,,1,2025,2025,empty in the file
+102,,,,units,,1,,2025,2025,empty in the file
+104,,,,buildings,,,1,2017,2017,empty in the file
+115,,,,buildings,,,1,2025,2025,empty in the file
+116,,,,buildings,,,1,2018,2018,empty in the file
+119,,,,buildings,,,1,2022,2022,empty in the file
+120,,,,buildings,,,1,2025,2025,empty in the file
+122,,,,buildings,,,1,2019,2019,empty in the file
+123,,,,units;buildings,,1,1,2024,2024,empty in the file
+131,,,,buildings,,,1,2025,2025,empty in the file
+137,,,,buildings,,,1,2018,2018,empty in the file
+144,,,,buildings,,,1,2026,2026,empty in the file
+145,,,,buildings,,,1,2023,2023,empty in the file
+147,,,,buildings,,,1,2024,2024,empty in the file
+150,,,,units;buildings,,1,1,2024,2024,empty in the file
+156,,,,buildings,,,1,2015,2015,empty in the file
+158,,,,buildings,,,1,2016,2016,empty in the file
+167,,,,buildings,,,1,2026,2026,empty in the file
+169,,,,buildings,,,1,2013,2013,empty in the file
+178,,,,units;buildings,,1,1,2021,2026,empty in the file
+182,,,,units;buildings,,1,2,2022,2022,empty in the file
+188,,,,buildings,,,1,2023,2023,empty in the file
+192,,,,buildings,,,1,2026,2026,empty in the file
+194,,,,buildings,,,1,2013,2013,empty in the file
+196,,,,buildings,,,1,2012,2012,empty in the file
+197,,,,buildings,,,1,2010,2010,empty in the file
+198,,,,buildings,,,1,2019,2019,empty in the file
+199,,,,buildings,,,1,2017,2017,empty in the file
+208,,,,buildings,,,2,2009,2009,empty in the file
+210,,,,buildings,,,2,2009,2023,empty in the file
+215,,,,buildings,,,1,2022,2022,empty in the file
+216,,,,buildings,,,1,2016,2016,empty in the file
+222,,,,buildings,,,2,2021,2021,empty in the file
+223,,,,units;buildings,,1,1,2017,2019,empty in the file
+225,,,,buildings,,,1,2019,2019,empty in the file
+227,,,,buildings,,,1,2023,2023,empty in the file
+239,,,,buildings,,,1,2022,2022,empty in the file
+242,,,,buildings,,,1,2019,2019,empty in the file
+247,,,,buildings,,,1,2014,2014,empty in the file
+250,,,,buildings,,,1,2017,2017,empty in the file
+264,,,,buildings,,,2,2021,2022,empty in the file
+266,,,,buildings,,,1,2016,2016,empty in the file
+275,,,,buildings,,,1,2015,2015,empty in the file
+281,,,,buildings,,,1,2015,2015,empty in the file
+286,,,,buildings,,,1,2020,2020,empty in the file
+290,,,,buildings,,,1,2015,2015,empty in the file
+293,,,,buildings,,,1,2022,2022,empty in the file
+295,,,,buildings,,,1,2016,2016,empty in the file
+301,,,,units;buildings,,1,1,2021,2026,empty in the file
+305,,,,buildings,,,1,2008,2008,empty in the file
+327,,,,buildings,,,1,2018,2018,empty in the file
+333,,,,buildings,,,1,2024,2024,empty in the file
+349,,,,buildings,,,1,2017,2017,empty in the file
+350,,,,buildings,,,1,2019,2019,empty in the file
+361,,,,buildings,,,1,2022,2022,empty in the file
+370,,,,buildings,,,2,2017,2025,empty in the file
+376,,,,buildings,,,1,2014,2014,empty in the file
+385,,,,buildings,,,1,2022,2022,empty in the file
+421,Shop,محل,,units;buildings,,104468,516,2010,2026,same English label under 2 ids
+422,Office,مكتب,,units;buildings,,159299,79,2010,2026,same English label under 2 ids
+436,,,,buildings,,,2,2017,2017,empty in the file
+441,Clinic,عيادة,,units;buildings,,614,321,2010,2026,
+461,Health club,نادي صحي,,units;buildings,,245,15,2011,2026,
+462,,,,buildings,,,1,2015,2015,empty in the file
+472,,,,buildings,,,1,2023,2023,empty in the file
+481,,,,buildings,,,1,2014,2014,empty in the file; id appears with 2 different labels
+481,Storage,تخزين,,units,,1165,,2010,2026,id appears with 2 different labels
+491,,,,buildings,,,1,2015,2015,empty in the file
+492,,,,buildings,,,1,2017,2017,empty in the file
+501,Store,مخزن,,transactions;units;buildings,320,1150,2,2009,2026,
+521,Hotel,Hotel,,units;buildings,,18520,11,2011,2026,Arabic label is not in Arabic script; same English label under 2 ids
+541,GYM,صالة رياضية,,units,,166,,2011,2026,same English label under 2 ids
+561,School,مدرسه,,units;buildings,,368,26,2011,2026,
+566,,,,buildings,,,1,2018,2018,empty in the file
+579,,,,buildings,,,1,2016,2016,empty in the file
+581,Mezzanine,ميزانين,,units,,31,,2012,2016,
+601,Room,غرفة,,units;buildings,,1224,3,2011,2026,
+621,Penthouse,بينت هاوس,,units;buildings,,24,2,2012,2026,
+641,Sign board,لوحة اعلانية,,units,,48,,2012,2026,
+661,Bank,بنك,,units;buildings,,18,2,2011,2018,
+675,,,,buildings,,,1,2013,2013,empty in the file
+681,Fish counter,سمك,,units,,166,,2012,2016,
+701,Lab,مختبر,,units,,4,,2012,2013,
+702,Open space,مساحه فاضية,,units,,1041,,2011,2026,
+796,,,,buildings,,,1,2017,2017,empty in the file
+824,,,,buildings,,,1,2013,2013,empty in the file
+985,Staff Accommodatoion,سكن موظفين,,units;buildings,,4195,26,2010,2025,
+1004,,,,buildings,,,1,2017,2017,empty in the file
+1597,,,,buildings,,,1,2016,2016,empty in the file
+104568513,Poultry Farm,مزرعة دواجن,,units;buildings,,11,1,2013,2016,
+105883632,Pertol Station,محطة وقود,,units,,34,,2013,2024,
+106229782,Warehouse with a mezzanine,صق,,units,,15,,2012,2012,the Arabic label is cut short
+106231550,WorkShop with a mezzanine,عربية,,units,,6,,2011,2020,the Arabic label does not match the English one
+117831586,Service Center,مركز خدمة,,units,,13,,2011,2017,
+124013546,OPEN STORAGE SHED,التخزين المفتوحة,,units,,1,,2013,2013,
+124028616,Hospital,مستشفى,,units;buildings,,39,14,2012,2026,
+137235566,"Coffe shop,Fast Food",ي,,units,,12,,2012,2023,the Arabic label is cut short
+137481366,"Internet cafe , Fast Food","مقهى للانترنت ,الوجبات السريعة",,units,,1,,2013,2013,
+158079256,Open Land,أرض فضاء,,units,,35,,2012,2025,
+158086236,Nursery,حضانه أطفال,,units;buildings,,29,55,2011,2026,
+159265486,Spa,منتجع,,units,,23,,2011,2026,
+170501486,2 bed rooms+hall+Maids Room,غرف نوم + صالة + غرفة خدم,2,units,,40,,2013,2016,
+188076086,Garden,حديقة,,units,,1,,2016,2016,
+194943816,Ladies Saloon,السيدات صالون,,units,,99,,2010,2025,
+399300136,Hotel apartments,شقق فندقيه,,units,,199,,2016,2017,
+410743306,Farm,مزرعه,,units;buildings,,20,8,2013,2026,
+548354666,Commercial villa,فيلا تجارية,,units;buildings,,2,202,2010,2026,
+608333096,Portacabin Rooms,portacabin غرف,,units,,3710,,2010,2021,
+756614636,Horse stable,إسطبل خيول,,units;buildings,,5,2,2012,2022,
+790818286,kitchen,مطبخ,,units;buildings,,12,4,2012,2026,
+801092396,15 bed room+hall,خمسة عشر غرفة,15,units;buildings,,3,22,2012,2026,
+875988406,11 bed rooms+hall,11 غرف نوم + صالة,11,units;buildings,,2,49,2012,2026,
+1348597356,Desk,مكت,,units,,7,,2010,2026,
+1671482716,laboratory,مختبر,,units,,7,,2011,2022,
+1914197216,church,كنيسة,,units,,1,,2022,2022,
+2117935896,hotel building,مبنى الفندق,,units,,2,,2012,2013,
+,2 B/R,غرفتين,2,transactions,345508,,,2003,2026,
+,4 B/R,أربع غرف,4,transactions,63583,,,2007,2026,
+,GYM,GYM,,transactions,21,,,2011,2025,Arabic label is not in Arabic script; same English label under 2 ids
+,Office,مكتب,,transactions,61228,,,2008,2026,same English label under 2 ids
+,PENTHOUSE,بنتهاوس,,transactions,1609,,,2007,2026,
+,Shop,محل,,transactions,6923,,,2008,2026,same English label under 2 ids
+,,,,transactions;units;buildings,382848,296029,31084,1416,2026,empty in the file

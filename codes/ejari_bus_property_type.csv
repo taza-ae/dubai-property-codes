@@ -1,0 +1,7 @@
+id,name_en,name_ar,registers,rows_rent_contracts,first_seen,last_seen,note
+0,Land,أرض,rent_contracts,64619,2010,2027,
+1,Building,مبنى,rent_contracts,4022,2007,2027,
+2,Unit,وحدة,rent_contracts,8728693,2001,2205,
+4,Villa,فيلا,rent_contracts,699995,2005,2033,
+5,Virtual Unit,وحدة افتراضية,rent_contracts,1277624,2010,2106,
+,,,rent_contracts,3582,2007,2026,empty in the file
