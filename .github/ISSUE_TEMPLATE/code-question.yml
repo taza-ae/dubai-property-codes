@@ -1,0 +1,28 @@
+name: New code, wrong label or a schema that fails
+description: A code that is missing, a label that looks wrong, or a fresh download that does not validate.
+title: "[codes] "
+labels: ["codes"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please do not post personal details, names of people or private documents here; issues are public.
+  - type: input
+    id: file
+    attributes:
+      label: Which list or schema
+      description: For example "codes/procedure.csv" or "schema/rent_contracts.json".
+    validations:
+      required: true
+  - type: input
+    id: download
+    attributes:
+      label: Which download
+      description: The file name as the portal gave it, for example transactions_2026-12-01_16-01-22_0001.csv.gz
+  - type: textarea
+    id: what
+    attributes:
+      label: What you see and what you expected
+      description: Paste the code, the labels or the validation message.
+    validations:
+      required: true
