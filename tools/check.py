@@ -5,7 +5,8 @@
     python3 tools/check.py --diff OLD_DIR NEW_DIR  # what changed between two releases of codes/
 
 The first form checks: every row of every list comes from the files byte for byte; the row counts of a list add up
-to the row count of each file it is read from; no column that names private parties became a list.
+to the row count of each file it is read from; no column that names private parties became a list; and in
+dm_community.csv each community number and each DLD area appears once.
 The second form prints new codes, codes that left, renamed labels and big changes in row counts.
 """
 import csv, glob, json, os, sys, collections
@@ -37,9 +38,22 @@ def check_profile(prof_path):
                 print(f'FAIL {name}: labels {r.get("name_en")!r} / {r.get("name_ar")!r} are not in the files'); bad += 1
         for h in rows[0].keys() if rows else []:
             if h in PRIVATE: print(f'FAIL {name}: column {h} names private parties'); bad += 1
+    bad += check_dm_community()
     for name in FLAG_LISTS:
         if not os.path.exists(os.path.join(REPO, 'codes', name + '.csv')): print(f'FAIL missing codes/{name}.csv'); bad += 1
     print('checks failed:', bad) if bad else print('all checks passed')
+    return bad
+
+def check_dm_community():
+    """codes/dm_community.csv: one row per number, one number per DLD area, sector = first digit."""
+    bad = 0
+    rows = read(os.path.join(REPO, 'codes', 'dm_community.csv'))
+    nos = [r['community_no'] for r in rows]; areas = [r['dld_area_id'] for r in rows if r['dld_area_id']]
+    if len(nos) != len(set(nos)): print('FAIL dm_community: a community number repeats'); bad += 1
+    if len(areas) != len(set(areas)): print('FAIL dm_community: a DLD area has two community numbers'); bad += 1
+    for r in rows:
+        if len(r['community_no']) == 3 and r['sector'] != r['community_no'][0]:
+            print(f'FAIL dm_community: {r["community_no"]} has sector {r["sector"]}'); bad += 1
     return bad
 
 def key(r): return (r.get('id', ''), r.get('name_en', ''), r.get('name_ar', ''))
