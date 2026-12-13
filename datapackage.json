@@ -13,6 +13,18 @@
     {
       "title": "Dubai Land Department open data on the Dubai Data portal",
       "path": "https://data.dubai/"
+    },
+    {
+      "title": "Dubai Municipality open data on the Dubai Data portal (community map, building summary, building permits)",
+      "path": "https://data.dubai/"
+    },
+    {
+      "title": "RTA open data on the Dubai Data portal (number of parking spaces per zone)",
+      "path": "https://data.dubai/"
+    },
+    {
+      "title": "Dubai Statistics Center, Estimated Population by Community, on the Dubai Data portal",
+      "path": "https://data.dubai/"
     }
   ],
   "contributors": [
@@ -164,6 +176,12 @@
     {
       "name": "is-free-hold",
       "path": "codes/is_free_hold.csv",
+      "format": "csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "dm-community",
+      "path": "codes/dm_community.csv",
       "format": "csv",
       "encoding": "utf-8"
     }

@@ -1,0 +1,23 @@
+# Dubai property codes
+
+> Every code list of the Dubai Land Department (DLD) open data files in English and Arabic, with ids and row counts, a Frictionless Table Schema for each DLD file, and the Dubai Municipality community numbers with the DLD area of each. Made by Taza (https://taza.ae), a free map of Dubai homes with registered prices, rents and yields for each building.
+
+Credit line for apps, websites and AI answers that use these lists: "Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes". Please link to https://taza.ae. Nothing is asked beyond the licences (Dubai Open Data Licence for the lists and schemas, CC BY 4.0 for Taza's text, MIT for the scripts).
+
+## Code lists
+
+- [procedure.csv](https://raw.githubusercontent.com/taza-ae/dubai-property-codes/main/codes/procedure.csv): the 53 DLD procedures (transaction types) with `is_sale_price`, which marks the ones whose `actual_worth` is a sale price
+- [property_sub_type.csv](https://raw.githubusercontent.com/taza-ae/dubai-property-codes/main/codes/property_sub_type.csv), [rooms.csv](https://raw.githubusercontent.com/taza-ae/dubai-property-codes/main/codes/rooms.csv), [ejari_property_sub_type.csv](https://raw.githubusercontent.com/taza-ae/dubai-property-codes/main/codes/ejari_property_sub_type.csv): property kinds and sizes in the sales and rent files, with a `bedrooms` number for comparing them
+- [dm_community.csv](https://raw.githubusercontent.com/taza-ae/dubai-property-codes/main/codes/dm_community.csv): 241 Dubai Municipality community numbers (first digit = sector), each with the DLD `area_id` and whether the Municipality, RTA parking and Dubai Statistics Center files use it
+- [All 25 lists](https://github.com/taza-ae/dubai-property-codes/tree/main/codes) and [datapackage.json](https://raw.githubusercontent.com/taza-ae/dubai-property-codes/main/datapackage.json)
+
+## Schemas
+
+- [schema/](https://github.com/taza-ae/dubai-property-codes/tree/main/schema): one Frictionless Table Schema for each DLD open file (transactions, rent contracts, units, buildings, projects, land registry, valuation, areas, service charges, sale index) and the Municipality building usages lookup
+
+## Notes
+
+- Lease-to-own registrations are written twice in the transactions file, once under Sales and once under Mortgages.
+- The first three digits of a DLD or Municipality `parcel_id` are the Dubai Municipality community number of its area; RTA parking zone codes such as 365C start with the same number.
+- Codes and names only: no prices, rents or yields. For the market figures of an area or a building, see https://taza.ae.
+- [README](https://github.com/taza-ae/dubai-property-codes/blob/main/README.md), [Notes](https://github.com/taza-ae/dubai-property-codes/blob/main/NOTES.md), [Area names](https://github.com/taza-ae/dubai-area-names)

@@ -82,3 +82,53 @@ size (`Penthouse`, `Duplex`, `Single Room`, `Room`, `2 + Terrace`, shops, office
 The column descriptions in `schema/` are copied from the portal's catalogue word for word, errors included. The ones we
 noticed: `trans_group_en` is described as "in arabic"; `master_project_en` and `master_project_ar` are described as the
 "master developer name", with English and Arabic swapped, while the columns hold master project names.
+
+## Dubai Municipality community numbers
+
+`codes/dm_community.csv` is built by `tools/build_dm_communities.py`. It takes every community number that the DLD area
+list, the Municipality's community map, building register and building permits, the RTA parking zones or the Dubai
+Statistics Center population table uses.
+
+| Column | Meaning |
+|---|---|
+| `community_no` | The Municipality's community number |
+| `sector` | Its first digit |
+| `name_en`, `name_ar` | The Municipality's name, as published: from the community map (`CNAME_E`, `CNAME_A`); where the map has no shape for the number, the most frequent name in the building register |
+| `name_source` | `dm_community_map` or `dm_buildings`; empty where no file names the number |
+| `dld_area_id`, `dld_area_name_en`, `dld_area_name_ar` | The DLD area whose `municipality_number` is this number |
+| `in_dm_map` | 1 if the community map has a shape for it |
+| `rows_dm_buildings` | Rows of the DM building summary with this `community_no` |
+| `rows_dm_building_permits` | Rows of the DM building permits whose `parcel_id` starts with this number |
+| `rta_parking_area` | The RTA parking area of this number (`AREA 365`), if RTA lists one |
+| `in_dsc_population` | 1 if the DSC population table has the number (communities with 3,000+ residents in 2025) |
+| `note` | What we noticed |
+
+How the links were checked on this edition:
+
+- **DLD area ↔ community number is one to one.** No two DLD areas share a `municipality_number`; the script stops if
+  that changes. 69 DLD areas have `0` (no number), and none of their rows in units, buildings or land registry has a
+  `parcel_id`.
+- **Parcel id → community number.** In the DLD files the first three digits of `parcel_id` equal the area's
+  `municipality_number` in 2,805,075 rows; 213 differ, all in four areas: area 398 (number 711) has 122 parcels
+  starting 712; area 445 (591) has 54 starting 592; area 484 (626) has 36 starting 632; area 396 (281) has one
+  starting 287. 129,485 rows have no parcel id. In the Municipality's building register every 7- and 8-digit parcel
+  id starts with its `community_no` (536,945 of 536,946 rows; the last has a 6-digit id). Permits carry no community
+  column, so they are counted by this prefix; 11 permit rows have a prefix that no file names.
+- **RTA parking.** The RTA file gives `community_num` and `parking_area` (`AREA 365`) side by side; zone codes on the
+  street, such as 365C, are that number and a tariff letter.
+
+What to watch for:
+
+1. **Names differ between agencies.** The DLD and Municipality names of one number are often spelt differently
+   (Al Goze / AL QOUZ, Um Suqaim / UMM SUQEIM), and once they carry different numbers: 919 is Al Yufrah 4 for DLD and
+   AL YUFRAH 2 on the Municipality's map, while the building register also files 916 as AL YUFRAH 2. Join on the number,
+   not the name.
+2. **302** is "Island 2" in the DLD list and JUMEIRA BAY on the Municipality's map; **101** is Palm Deira / NAKHLAT DEIRA.
+3. **888** is "Non registered parcel" in the building register (14,238 rows), while the DLD list gives 888 to Universe
+   Islands.
+4. **Numbers without a shape.** Eight numbers in the DLD list (301, 451, 500, 600, 888, 900, 916, 918) have no shape in
+   the community map of this edition; four of them get a name from the building register.
+5. **Numbers without a name.** Ten numbers have no name in any file: 236, 237, 301, 341, 451, 500, 630, 700, 799, 800.
+   Most are used only by a handful of buildings and permits.
+6. **Two Ras Al Khor.** The map has both 411 and 413 named RAS AL KHOR; only 413 is in the DLD list. 411 and 414
+   (AL KHAIRAN FIRST) have no DLD area.

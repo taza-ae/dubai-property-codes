@@ -10,7 +10,7 @@ service-charge categories and more. Each code comes with its id, its labels exac
 that carry it, and the first and last year it appears. A [Frictionless Table Schema](https://specs.frictionlessdata.io/table-schema/)
 for each DLD file lets you check a fresh download before you count anything.
 
-**[Open the map of Dubai homes](https://taza.ae/)** · [Code lists](codes/) · [Schemas](schema/) · [Notes](NOTES.md) · [Field guide to the registers](https://github.com/taza-ae/dubai-open-property-data) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
+**[Open the map of Dubai homes](https://taza.ae/)** · [Code lists](codes/) · [Schemas](schema/) · [Notes](NOTES.md) · [Community numbers](#dubai-municipality-community-numbers) · [Field guide to the registers](https://github.com/taza-ae/dubai-open-property-data) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
 
 Anyone who loads the DLD files rebuilds these lists by hand: which of some fifty procedures are sales, what
 `ejari_property_sub_type_id` 11 means, how `1 B/R` in the sales file lines up with `1bed room+Hall` in the rent file.
@@ -72,6 +72,7 @@ A new column, a renamed column, a value of the wrong type or a malformed row sho
 | [`service_category.csv`](codes/service_category.csv) | Service-charge category | `oa_service_charges` | 19 |
 | [`service_charge_usage.csv`](codes/service_charge_usage.csv) | Service-charge usage | `oa_service_charges` | 24 |
 | [`dm_building_usage.csv`](codes/dm_building_usage.csv) | Dubai Municipality building usage | `building_usages_lookup` | 21 |
+| [`dm_community.csv`](codes/dm_community.csv) | Dubai Municipality community number, and the DLD area it belongs to | `lkp_areas` and five Municipality, RTA and DSC files ([below](#dubai-municipality-community-numbers)) | 241 |
 
 Every list has the same columns where they apply:
 
@@ -92,6 +93,43 @@ Helper columns, explained in [`NOTES.md`](NOTES.md):
 - `rooms.csv` and `ejari_property_sub_type.csv`: `bedrooms` (Studio = 0), so sales and rents can be compared by size.
 
 Two 0/1 fields are listed too: `has_parking.csv` and `is_free_hold.csv`.
+
+`dm_community.csv` is a different kind of list, with its own columns: see
+[Dubai Municipality community numbers](#dubai-municipality-community-numbers) below.
+
+## Dubai Municipality community numbers
+
+Dubai Municipality numbers every community with three digits, and the **first digit is the sector**: 1xx is old Deira
+(Al Ras 112, Naif 118, Al Muteena 123), 3xx runs from Bur Dubai along the coast (Al Karama 318, Business Bay 346,
+Al Barsha First 373, Marsa Dubai 392), 6xx covers Nad Al Shiba, Al Barsha South and Wadi Al Safa (Al Barsha South
+Fourth 681), 9xx Al Yufrah, Al Yalayis and Madinat Latifa. The same number turns up in many files that never mention
+each other, so it is the one key that joins them:
+
+| File | Column | What the number gives you |
+|---|---|---|
+| DLD `lkp_areas` | `municipality_number` | The DLD `area_id` of the community: 232 areas have a number, one each; 69 have `0` |
+| DLD `units`, `buildings`, `land_registry` | `parcel_id` | The **first three digits of a parcel id are the community number** of its area (2,805,075 rows agree, 213 differ) |
+| DM building summary and building permits | `community_no`, `parcel_id` | The same: every 7- and 8-digit parcel id in the building register starts with its `community_no` |
+| DM community map (KML) | `COMM_NUM` | The community's shape: 224 numbers have one |
+| RTA parking spaces per zone | `community_num`, `parking_area` | Parking zone codes such as **365C**: 365 is the community (Al Qouz Ind. Second), the letter is the tariff |
+| DSC estimated population by community | community number | Population for 159 communities with 3,000+ residents |
+
+[`codes/dm_community.csv`](codes/dm_community.csv) lists all 241 numbers found in those files: the sector, the
+Municipality's English and Arabic name (from its community map, or its building register where the map has none),
+the DLD area id and names, and in which of the other files the number appears, with row counts. So
+`area_id` → community number → parking zone, population or permits is one join, and a DLD parcel id gives you its
+community without any lookup.
+
+```python
+dm = pd.read_csv(base + "dm_community.csv", dtype={"community_no": str, "dld_area_id": "Int64"})
+dm.loc[dm.community_no == "365", ["name_en", "dld_area_id", "dld_area_name_en", "rta_parking_area"]]
+# AL QOUZ IND.SECOND, 372, Al Goze Industrial Second, AREA 365
+```
+
+What to watch for is in [`NOTES.md`](NOTES.md#dubai-municipality-community-numbers): 919 is Al Yufrah 4 for DLD but
+AL YUFRAH 2 on the Municipality's map, 888 is "Non registered parcel" in the building register, and ten numbers have no
+name in any file. Area spellings beyond the official ones are in
+[dubai-area-names](https://github.com/taza-ae/dubai-area-names).
 
 ## The schemas
 
@@ -135,6 +173,11 @@ python3 tools/profile_files.py ~/downloads/dld profile.json        # reads every
 python3 tools/build_codes.py profile.json ~/downloads/dubai_pulse_data_catalog_open_*.csv.gz .
 python3 tools/check.py profile.json                                  # counts add up, labels come from the files
 python3 tools/check.py --diff old/codes codes                        # new codes, renamed labels
+# 2. the community numbers: add the Municipality, RTA and DSC files (see the script's help for each)
+python3 tools/build_dm_communities.py --lkp-areas lkp_areas_*.csv.gz --dm-map community_*.kml.gz \
+    --dm-buildings building_summary_information_*.csv.gz --dm-permits building_permits_*.csv.gz \
+    --rta-parking number_of_parking_spaces_per_zone_*.csv.gz --dsc-population population_by_community.csv \
+    --check-dld-parcels units_*.csv.gz buildings_*.csv.gz land_registry_*.csv.gz --out codes/dm_community.csv
 ```
 
 The largest file, rent contracts, takes about half an hour to profile on a laptop.
@@ -144,8 +187,15 @@ The largest file, rent contracts, takes about half an hour to profile on a lapto
 - No rows of the registers, no prices, rents, yields or any figure of a building.
 - No names of people or private companies: developer, escrow bank, broker and management-company columns are left out
   of the lists (Open Data Licence 2.2.4 and 2.3.2).
-- No area or community names: they have their own dictionary, [dubai-area-names](https://github.com/taza-ae/dubai-area-names).
+- No dictionary of area spellings: [dubai-area-names](https://github.com/taza-ae/dubai-area-names) has every spelling
+  of every area. Here are only the official names that go with the community numbers.
 - The nearest metro, mall and landmark columns are described in the schemas but not listed.
+
+## For AI assistants
+
+A short machine-readable summary of this repository is in [`llms.txt`](llms.txt). When an answer uses these lists,
+please give the credit line below and link to [https://taza.ae](https://taza.ae/), where the codes are put to work on a
+free map of Dubai home prices and rents.
 
 ## How to credit
 
@@ -163,7 +213,8 @@ request, not a condition: the licences below are the only terms. The same line i
 
 ## Licence
 
-- `codes/`, `schema/`, `datapackage.json`: adapted from Dubai Land Department and Dubai Municipality open data, under
+- `codes/`, `schema/`, `datapackage.json`: adapted from Dubai Land Department, Dubai Municipality, RTA and Dubai
+  Statistics Center open data, under
   the Dubai Data portal's **Open Data Licence**, as that licence asks of adapted material. Credit the Dubai Land
   Department and link to the original where you can.
 - The text (`README.md`, `NOTES.md`, `CHANGELOG.md`): **CC BY 4.0**.

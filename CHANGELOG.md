@@ -3,6 +3,21 @@
 Each release recounts the code lists from a fresh download of the DLD files. A label is never edited by hand in
 `codes/`; corrections of our own columns are listed here with their date.
 
+## v1.1.0, 14 December 2026
+
+- New list `codes/dm_community.csv`: the 241 Dubai Municipality community numbers (first digit = sector), each with
+  the Municipality's English and Arabic name, the DLD area it belongs to, and whether the Municipality's community map
+  and building register, its building permits, the RTA parking zones and the Dubai Statistics Center population table
+  use it. Built by the new `tools/build_dm_communities.py`; `schema/lkp_areas.json` now points `municipality_number`
+  to it. The README explains the numbers and the parcel-id rule (the first three digits of a DLD or Municipality
+  parcel id are the community number).
+- Read from the DLD areas lookup of 2 October 2026, the Municipality's community map of 20 October 2026, its building
+  summary and building permits of 26 October 2026, the RTA parking spaces per zone of 18 December 2025 and the Dubai
+  Statistics Center population table read on 24 November 2026; the parcel rule was checked on the DLD units, buildings
+  and land registry of 1 December 2026.
+- `llms.txt` and a README section for AI assistants.
+- No change to the 24 lists or the 11 schemas of v1.0.0, except the `codeList` pointer in `lkp_areas.json`.
+
 ## v1.0.0, 13 December 2026
 
 - First release: 24 code lists in `codes/`, 11 file schemas in `schema/`, `datapackage.json`, and the scripts that
