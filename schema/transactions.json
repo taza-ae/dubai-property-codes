@@ -1,0 +1,276 @@
+{
+  "fields": [
+    {
+      "name": "actual_worth",
+      "type": "number",
+      "description": "property price in the transaction",
+      "unit": "AED"
+    },
+    {
+      "name": "area_id",
+      "type": "integer",
+      "description": "area (community) id"
+    },
+    {
+      "name": "area_name_ar",
+      "type": "string",
+      "description": "community name in arabic as per dubai municipality"
+    },
+    {
+      "name": "area_name_en",
+      "type": "string",
+      "description": "community name in english  as per dubai municipality"
+    },
+    {
+      "name": "building_name_ar",
+      "type": "string",
+      "description": "building name in arabic a given by the developer (not nessesarly to similar to common name)",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "building_name_en",
+      "type": "string",
+      "description": "building name in english given by the developer (not nessesarly to similar to common name)",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "has_parking",
+      "type": "integer",
+      "description": "does the unit has a parking ? (0=no, 1=yes)",
+      "codeList": "codes/has_parking.csv"
+    },
+    {
+      "name": "instance_date",
+      "type": "date",
+      "description": "transaction registration data"
+    },
+    {
+      "name": "master_project_ar",
+      "type": "string",
+      "description": "master developer name in english"
+    },
+    {
+      "name": "master_project_en",
+      "type": "string",
+      "description": "master developer name in arabic"
+    },
+    {
+      "name": "meter_rent_price",
+      "type": "number",
+      "description": "the mortgage price per meter in lease to own procedures",
+      "unit": "AED per sq m"
+    },
+    {
+      "name": "meter_sale_price",
+      "type": "number",
+      "description": "meter price in the transaction",
+      "unit": "AED per sq m"
+    },
+    {
+      "name": "nearest_landmark_ar",
+      "type": "string",
+      "description": "the nearest landmark to the property of the transaction in arabic"
+    },
+    {
+      "name": "nearest_landmark_en",
+      "type": "string",
+      "description": "the nearest landmark to the property of the transaction in english"
+    },
+    {
+      "name": "nearest_mall_ar",
+      "type": "string",
+      "description": "the nearest mall to the property of the transaction in arabic"
+    },
+    {
+      "name": "nearest_mall_en",
+      "type": "string",
+      "description": "the nearest mall to the property of the transaction in english"
+    },
+    {
+      "name": "nearest_metro_ar",
+      "type": "string",
+      "description": "the nearest metro station to the property of the transaction in arabic"
+    },
+    {
+      "name": "nearest_metro_en",
+      "type": "string",
+      "description": "the nearest metro station to the property of the transaction in english"
+    },
+    {
+      "name": "no_of_parties_role_1",
+      "type": "integer",
+      "description": "number of transaction's parties with first role (seller , mortgagor .. etc )"
+    },
+    {
+      "name": "no_of_parties_role_2",
+      "type": "integer",
+      "description": "number of transaction's parties of second role (buyer , mortgagee .. etc )"
+    },
+    {
+      "name": "no_of_parties_role_3",
+      "type": "integer",
+      "description": "number of transaction's parties of third role (lessee , usufrutor .. etc )"
+    },
+    {
+      "name": "procedure_area",
+      "type": "number",
+      "description": "the area (size) in suare meter on which the transaction was carried out",
+      "unit": "sq m"
+    },
+    {
+      "name": "procedure_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/procedure.csv"
+    },
+    {
+      "name": "procedure_name_ar",
+      "type": "string",
+      "description": "sub type of the transaction (pre-registration sale , delayed sale , update mortgage , release mortgage ..etc) in arabic",
+      "codeList": "codes/procedure.csv"
+    },
+    {
+      "name": "procedure_name_en",
+      "type": "string",
+      "description": "sub type of the transaction (pre-registration sale , delayed sale , update mortgage , release mortgage ..etc)",
+      "codeList": "codes/procedure.csv"
+    },
+    {
+      "name": "project_name_ar",
+      "type": "string",
+      "description": "developer's project arabic name",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_name_en",
+      "type": "string",
+      "description": "developer's project english name",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_number",
+      "type": "number",
+      "description": "developer's project number"
+    },
+    {
+      "name": "property_sub_type_ar",
+      "type": "string",
+      "description": "sub type of the property (ex. for units : apartment , shop , office ..etc) in arabic",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_sub_type_en",
+      "type": "string",
+      "description": "sub type of the property (ex. for units : apartment , shop , office ..etc)",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_sub_type_id",
+      "type": "integer",
+      "description": "property_sub_type_id",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_type_ar",
+      "type": "string",
+      "description": "main type of the property (land , building , villa or unit) in arabic",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_type_en",
+      "type": "string",
+      "description": "main type of the property (land , building , villa or unit)",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_type_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_usage_ar",
+      "type": "string",
+      "description": "property use based zoning authority's regulations (residential  , commercial , industrial .. etc) in arabic",
+      "codeList": "codes/property_usage.csv"
+    },
+    {
+      "name": "property_usage_en",
+      "type": "string",
+      "description": "property use based zoning authority's regulations (residential  , commercial , industrial .. etc)",
+      "codeList": "codes/property_usage.csv"
+    },
+    {
+      "name": "reg_type_ar",
+      "type": "string",
+      "description": "type of registration (off-plan or existing properties)  in arabic",
+      "codeList": "codes/reg_type.csv"
+    },
+    {
+      "name": "reg_type_en",
+      "type": "string",
+      "description": "type of registration (off-plan or existing properties)",
+      "codeList": "codes/reg_type.csv"
+    },
+    {
+      "name": "reg_type_id",
+      "type": "integer",
+      "description": "type of registration (off-plan or existing properties)",
+      "codeList": "codes/reg_type.csv"
+    },
+    {
+      "name": "rent_value",
+      "type": "number",
+      "description": "the mortgage value in lease to own procedures",
+      "unit": "AED"
+    },
+    {
+      "name": "rooms_ar",
+      "type": "string",
+      "description": "number of rooms in arabic",
+      "codeList": "codes/rooms.csv"
+    },
+    {
+      "name": "rooms_en",
+      "type": "string",
+      "description": "number of room in english",
+      "codeList": "codes/rooms.csv"
+    },
+    {
+      "name": "transaction_id",
+      "type": "string",
+      "description": "a unique id of the transaction",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "trans_group_ar",
+      "type": "string",
+      "description": "high level group type of the transaction (sales , mortgages , gifts)",
+      "codeList": "codes/trans_group.csv"
+    },
+    {
+      "name": "trans_group_en",
+      "type": "string",
+      "description": "high level group type of the transaction (sales , mortgages , gifts) in arabic",
+      "codeList": "codes/trans_group.csv"
+    },
+    {
+      "name": "trans_group_id",
+      "type": "integer",
+      "description": "the unique id of transaction group",
+      "codeList": "codes/trans_group.csv"
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%dT%H:%M:%S.%fZ",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "transaction_id"
+}

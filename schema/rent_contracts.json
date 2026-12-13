@@ -1,0 +1,246 @@
+{
+  "fields": [
+    {
+      "name": "actual_area",
+      "type": "number",
+      "description": "property current area (size)",
+      "unit": "sq m"
+    },
+    {
+      "name": "annual_amount",
+      "type": "number",
+      "description": "calculated annual amount in case of not 12 month contract",
+      "unit": "AED"
+    },
+    {
+      "name": "area_id",
+      "type": "integer",
+      "description": "area (community) id"
+    },
+    {
+      "name": "area_name_ar",
+      "type": "string",
+      "description": "community name in english  as per dubai municipality"
+    },
+    {
+      "name": "area_name_en",
+      "type": "string",
+      "description": "community name inarabic  as per dubai municipality"
+    },
+    {
+      "name": "contract_amount",
+      "type": "number",
+      "description": "contract amount in aed",
+      "unit": "AED"
+    },
+    {
+      "name": "contract_end_date",
+      "type": "date",
+      "description": "actual end date of the contract"
+    },
+    {
+      "name": "contract_id",
+      "type": "string",
+      "description": "contract unique id",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "contract_reg_type_ar",
+      "type": "string",
+      "description": "registration type (new or  renew) in arabic",
+      "codeList": "codes/contract_reg_type.csv"
+    },
+    {
+      "name": "contract_reg_type_en",
+      "type": "string",
+      "description": "registration type (new or  renew)",
+      "codeList": "codes/contract_reg_type.csv"
+    },
+    {
+      "name": "contract_reg_type_id",
+      "type": "integer",
+      "description": "registration type : 1 = new  , 2 = renew",
+      "codeList": "codes/contract_reg_type.csv"
+    },
+    {
+      "name": "contract_start_date",
+      "type": "date",
+      "description": "actual start date of the contrac"
+    },
+    {
+      "name": "ejari_bus_property_type_ar",
+      "type": "string",
+      "description": "property type name in arabic",
+      "codeList": "codes/ejari_bus_property_type.csv"
+    },
+    {
+      "name": "ejari_bus_property_type_en",
+      "type": "string",
+      "description": "property type name in english",
+      "codeList": "codes/ejari_bus_property_type.csv"
+    },
+    {
+      "name": "ejari_bus_property_type_id",
+      "type": "integer",
+      "description": "property type (0= land , 1 = building , 2 = unit ..etc)",
+      "codeList": "codes/ejari_bus_property_type.csv"
+    },
+    {
+      "name": "ejari_property_sub_type_ar",
+      "type": "string",
+      "description": "low level division on property's type ( number of rooms ) in arabic",
+      "codeList": "codes/ejari_property_sub_type.csv"
+    },
+    {
+      "name": "ejari_property_sub_type_en",
+      "type": "string",
+      "description": "low level division on property's type id ( number of rooms )",
+      "codeList": "codes/ejari_property_sub_type.csv"
+    },
+    {
+      "name": "ejari_property_sub_type_id",
+      "type": "integer",
+      "description": "low level division on property's type id ( number of rooms )",
+      "codeList": "codes/ejari_property_sub_type.csv"
+    },
+    {
+      "name": "ejari_property_type_ar",
+      "type": "string",
+      "description": "proeprty sub type name in arabic",
+      "codeList": "codes/ejari_property_type.csv"
+    },
+    {
+      "name": "ejari_property_type_en",
+      "type": "string",
+      "description": "property sub type name in english",
+      "codeList": "codes/ejari_property_type.csv"
+    },
+    {
+      "name": "ejari_property_type_id",
+      "type": "integer",
+      "description": "property sub type (e.g. in case of untis : shop , apartment, office ..etc)",
+      "codeList": "codes/ejari_property_type.csv"
+    },
+    {
+      "name": "is_free_hold",
+      "type": "integer",
+      "description": "is the property free hold ? 1= yes ,0 = no",
+      "codeList": "codes/is_free_hold.csv"
+    },
+    {
+      "name": "line_number",
+      "type": "integer",
+      "description": "serial number of contract's properties",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "master_project_ar",
+      "type": "string",
+      "description": "master developer name in arabic"
+    },
+    {
+      "name": "master_project_en",
+      "type": "string",
+      "description": "master developer name in english"
+    },
+    {
+      "name": "nearest_landmark_ar",
+      "type": "string",
+      "description": "the nearest landmark to the property of the transaction in arabic"
+    },
+    {
+      "name": "nearest_landmark_en",
+      "type": "string",
+      "description": "the nearest landmark to the property of the transaction in engish"
+    },
+    {
+      "name": "nearest_mall_ar",
+      "type": "string",
+      "description": "the nearest mall to the property of the transaction in english"
+    },
+    {
+      "name": "nearest_mall_en",
+      "type": "string",
+      "description": "the nearest mall to the property of the transaction in english"
+    },
+    {
+      "name": "nearest_metro_ar",
+      "type": "string",
+      "description": "the nearest metro station to the property of the transaction in arabic"
+    },
+    {
+      "name": "nearest_metro_en",
+      "type": "string",
+      "description": "the nearest metro station to the property of the transaction in arabic"
+    },
+    {
+      "name": "no_of_prop",
+      "type": "integer",
+      "description": "number of properties in the contract"
+    },
+    {
+      "name": "project_name_ar",
+      "type": "string",
+      "description": "developer's project arabic name",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_name_en",
+      "type": "string",
+      "description": "developer's project english name",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_number",
+      "type": "number",
+      "description": "developer's project number"
+    },
+    {
+      "name": "property_usage_ar",
+      "type": "string",
+      "description": "property use based zoning authority's regulations (residential  , commercial , industrial .. etc) in arabic",
+      "codeList": "codes/property_usage.csv"
+    },
+    {
+      "name": "property_usage_en",
+      "type": "string",
+      "description": "property use based zoning authority's regulations (residential  , commercial , industrial .. etc)",
+      "codeList": "codes/property_usage.csv"
+    },
+    {
+      "name": "tenant_type_ar",
+      "type": "string",
+      "description": "tenant type in arabic",
+      "codeList": "codes/tenant_type.csv"
+    },
+    {
+      "name": "tenant_type_en",
+      "type": "string",
+      "description": "tenant type in english",
+      "codeList": "codes/tenant_type.csv"
+    },
+    {
+      "name": "tenant_type_id",
+      "type": "integer",
+      "description": "tenant type (1= person , 2 = company/authority)",
+      "codeList": "codes/tenant_type.csv"
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%dT%H:%M:%S.%fZ",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": [
+    "contract_id",
+    "line_number"
+  ]
+}

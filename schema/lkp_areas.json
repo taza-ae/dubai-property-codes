@@ -1,0 +1,37 @@
+{
+  "fields": [
+    {
+      "name": "area_id",
+      "type": "number",
+      "description": "the community code(land department coding)",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "municipality_number",
+      "type": "integer",
+      "description": "the community code(dubai municipality coding)"
+    },
+    {
+      "name": "name_ar",
+      "type": "string",
+      "description": "the community's name in arabic."
+    },
+    {
+      "name": "name_en",
+      "type": "string",
+      "description": "the community's name in english."
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%d %H:%M:%S.%f",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "area_id"
+}

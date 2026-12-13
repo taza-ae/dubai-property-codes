@@ -1,0 +1,218 @@
+{
+  "fields": [
+    {
+      "name": "area_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "area_name_ar",
+      "type": "string",
+      "description": "the name of the area on which the project in arabic"
+    },
+    {
+      "name": "area_name_en",
+      "type": "string",
+      "description": "the name of the area on which the project in english"
+    },
+    {
+      "name": "cancellation_date",
+      "type": "date",
+      "description": "the date of cancellation date when the cancellation of the project happened"
+    },
+    {
+      "name": "completion_date",
+      "type": "date",
+      "description": "completion date expected date of termination of the project"
+    },
+    {
+      "name": "developer_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "developer_name",
+      "type": "string",
+      "description": "developer_name",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "developer_number",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "escrow_agent_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "escrow_agent_name",
+      "type": "string",
+      "description": "is the trustee bank name",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "master_developer_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "master_developer_name",
+      "type": "string",
+      "description": "master_developer_name",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "master_developer_number",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "master_project_ar",
+      "type": "string",
+      "description": "name of the project's master developer in arabic"
+    },
+    {
+      "name": "master_project_en",
+      "type": "string",
+      "description": "name of the project's master developer in english"
+    },
+    {
+      "name": "no_of_buildings",
+      "type": "integer",
+      "description": "number of project buildings"
+    },
+    {
+      "name": "no_of_lands",
+      "type": "integer",
+      "description": "number of project lands other than the main land"
+    },
+    {
+      "name": "no_of_units",
+      "type": "integer",
+      "description": "number of project units"
+    },
+    {
+      "name": "no_of_villas",
+      "type": "integer",
+      "description": "number of project villas"
+    },
+    {
+      "name": "percent_completed",
+      "type": "number",
+      "description": "percentage of completion is calculated by conducting an inspection request for the project",
+      "unit": "percent"
+    },
+    {
+      "name": "project_classification_ar",
+      "type": "string",
+      "description": "classification of the project : apartment complex, villas,..etc..",
+      "codeList": "codes/project_classification.csv"
+    },
+    {
+      "name": "project_classification_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/project_classification.csv"
+    },
+    {
+      "name": "project_description_ar",
+      "type": "string",
+      "description": "project description in which to write any details regarding the project by the auditor in arabic",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_description_en",
+      "type": "string",
+      "description": "project description in which to write any details regarding the project by the auditor in english",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_end_date",
+      "type": "date",
+      "description": "the expected date for the end of the project"
+    },
+    {
+      "name": "project_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "project_name",
+      "type": "string",
+      "description": "name that was developed by the developer",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_number",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "project_start_date",
+      "type": "date",
+      "description": "the expected date for the start of the project"
+    },
+    {
+      "name": "project_status",
+      "type": "string",
+      "description": "the project status: active, canceled, canceled at the request of the institution, canceled based on the request of the developer",
+      "codeList": "codes/project_status.csv"
+    },
+    {
+      "name": "project_status_ar",
+      "type": "string",
+      "description": "the project status: active, canceled, canceled at the request of the institution, canceled based on the request of the developer in arabic",
+      "codeList": "codes/project_status.csv"
+    },
+    {
+      "name": "project_type_ar",
+      "type": "string",
+      "description": "project type in arabic",
+      "codeList": "codes/project_type.csv"
+    },
+    {
+      "name": "project_type_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/project_type.csv"
+    },
+    {
+      "name": "property_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "zoning_authority_ar",
+      "type": "string",
+      "description": "parcel zoning authority arabic name",
+      "codeList": "codes/zoning_authority.csv"
+    },
+    {
+      "name": "zoning_authority_en",
+      "type": "string",
+      "description": "parcel zoning authority english name",
+      "codeList": "codes/zoning_authority.csv"
+    },
+    {
+      "name": "zoning_authority_id",
+      "type": "integer",
+      "description": "parcel zoning authority id",
+      "codeList": "codes/zoning_authority.csv"
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%d %H:%M:%S.%f",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "project_id"
+}

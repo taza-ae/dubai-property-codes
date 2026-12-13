@@ -1,0 +1,185 @@
+{
+  "fields": [
+    {
+      "name": "actual_area",
+      "type": "number",
+      "description": "area size - by dubai municipality",
+      "unit": "sq m"
+    },
+    {
+      "name": "area_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "area_name_ar",
+      "type": "string",
+      "description": "name of the area on which the project in arabic"
+    },
+    {
+      "name": "area_name_en",
+      "type": "string",
+      "description": "name of the area on which the project in english"
+    },
+    {
+      "name": "is_free_hold",
+      "type": "integer",
+      "description": "is it in the list of lands which allows foreigners to own? (0 no or 1 yes)",
+      "codeList": "codes/is_free_hold.csv"
+    },
+    {
+      "name": "is_registered",
+      "type": "number",
+      "description": "flag"
+    },
+    {
+      "name": "land_number",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "land_sub_number",
+      "type": "number",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "land_type_ar",
+      "type": "string",
+      "description": "the purpose of land use in arabic",
+      "codeList": "codes/land_type.csv"
+    },
+    {
+      "name": "land_type_en",
+      "type": "string",
+      "description": "the purpose of land use in english",
+      "codeList": "codes/land_type.csv"
+    },
+    {
+      "name": "land_type_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/land_type.csv"
+    },
+    {
+      "name": "master_project_ar",
+      "type": "string",
+      "description": "master_project_ar"
+    },
+    {
+      "name": "master_project_en",
+      "type": "string",
+      "description": "master_project_en"
+    },
+    {
+      "name": "master_project_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "munc_number",
+      "type": "integer",
+      "description": "is a number that is given by the dubai municipality"
+    },
+    {
+      "name": "munc_zip_code",
+      "type": "integer",
+      "description": "munc_zip_code"
+    },
+    {
+      "name": "parcel_id",
+      "type": "number",
+      "description": "parcel_id"
+    },
+    {
+      "name": "pre_registration_number",
+      "type": "string",
+      "description": "pre_registration_number"
+    },
+    {
+      "name": "project_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "project_name_ar",
+      "type": "string",
+      "description": "name by developer in arabic",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_name_en",
+      "type": "string",
+      "description": "name by developer in english",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "property_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "property_sub_type_ar",
+      "type": "string",
+      "description": "property_sub_type_ar",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_sub_type_en",
+      "type": "string",
+      "description": "property_sub_type_en",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_sub_type_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_type_ar",
+      "type": "string",
+      "description": "type of property was built on the land in arabic",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_type_en",
+      "type": "string",
+      "description": "type of property was built on the land in english",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_type_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "separated_from",
+      "type": "integer",
+      "description": "number of land which it was separated from"
+    },
+    {
+      "name": "separated_reference",
+      "type": "integer",
+      "description": "number generated through the system while separation"
+    },
+    {
+      "name": "zone_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%d %H:%M:%S.%f",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "property_id"
+}

@@ -1,0 +1,270 @@
+{
+  "fields": [
+    {
+      "name": "actual_area",
+      "type": "number",
+      "description": "actual_area",
+      "unit": "sq m"
+    },
+    {
+      "name": "actual_common_area",
+      "type": "number",
+      "description": "actual_common_area",
+      "unit": "sq m"
+    },
+    {
+      "name": "area_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "area_name_ar",
+      "type": "string",
+      "description": "area_name_ar"
+    },
+    {
+      "name": "area_name_en",
+      "type": "string",
+      "description": "area_name_en"
+    },
+    {
+      "name": "building_number",
+      "type": "string",
+      "description": "building_number"
+    },
+    {
+      "name": "common_area",
+      "type": "number",
+      "description": "common_area",
+      "unit": "sq m"
+    },
+    {
+      "name": "creation_date",
+      "type": "datetime",
+      "format": "%Y-%m-%dT%H:%M:%S.%fZ",
+      "description": "creation_date"
+    },
+    {
+      "name": "floor",
+      "type": "string",
+      "description": "floor"
+    },
+    {
+      "name": "grandparent_property_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "is_free_hold",
+      "type": "integer",
+      "description": "is_free_hold",
+      "codeList": "codes/is_free_hold.csv"
+    },
+    {
+      "name": "is_lease_hold",
+      "type": "integer",
+      "description": "is_lease_hold"
+    },
+    {
+      "name": "is_registered",
+      "type": "number",
+      "description": "is_registered"
+    },
+    {
+      "name": "land_number",
+      "type": "integer",
+      "description": "land_number"
+    },
+    {
+      "name": "land_sub_number",
+      "type": "number",
+      "description": "land_sub_number"
+    },
+    {
+      "name": "land_type_ar",
+      "type": "string",
+      "description": "land_type_ar",
+      "codeList": "codes/land_type.csv"
+    },
+    {
+      "name": "land_type_en",
+      "type": "string",
+      "description": "land_type_en",
+      "codeList": "codes/land_type.csv"
+    },
+    {
+      "name": "land_type_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/land_type.csv"
+    },
+    {
+      "name": "master_project_ar",
+      "type": "string",
+      "description": "master_project_ar"
+    },
+    {
+      "name": "master_project_en",
+      "type": "string",
+      "description": "master_project_en"
+    },
+    {
+      "name": "master_project_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "munc_number",
+      "type": "integer",
+      "description": "munc_number"
+    },
+    {
+      "name": "munc_zip_code",
+      "type": "integer",
+      "description": "munc_zip_code"
+    },
+    {
+      "name": "parcel_id",
+      "type": "number",
+      "description": "parcel_id"
+    },
+    {
+      "name": "parent_property_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "parking_allocation_type",
+      "type": "number",
+      "description": "parking_type_id",
+      "codeList": "codes/parking_allocation_type.csv"
+    },
+    {
+      "name": "parking_allocation_type_ar",
+      "type": "string",
+      "description": "parking_type_ar",
+      "codeList": "codes/parking_allocation_type.csv"
+    },
+    {
+      "name": "parking_allocation_type_en",
+      "type": "string",
+      "description": "parking_type_en",
+      "codeList": "codes/parking_allocation_type.csv"
+    },
+    {
+      "name": "pre_registration_number",
+      "type": "string",
+      "description": "pre_registration_number"
+    },
+    {
+      "name": "project_id",
+      "type": "integer",
+      "description": "project_id"
+    },
+    {
+      "name": "project_name_ar",
+      "type": "string",
+      "description": "project_name_ar",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "project_name_en",
+      "type": "string",
+      "description": "project_name_en",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "property_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "property_sub_type_ar",
+      "type": "string",
+      "description": "property_sub_type_ar",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_sub_type_en",
+      "type": "string",
+      "description": "property_sub_type_en",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_sub_type_id",
+      "type": "number",
+      "description": "number generated through the system",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_type_ar",
+      "type": "string",
+      "description": "property_type_ar",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_type_en",
+      "type": "string",
+      "description": "property_type_en",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_type_id",
+      "type": "number",
+      "description": "number generated through the system",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "rooms",
+      "type": "integer",
+      "description": "rooms",
+      "codeList": "codes/rooms.csv"
+    },
+    {
+      "name": "rooms_ar",
+      "type": "string",
+      "description": "rooms_ar",
+      "codeList": "codes/rooms.csv"
+    },
+    {
+      "name": "rooms_en",
+      "type": "string",
+      "description": "rooms_en",
+      "codeList": "codes/rooms.csv"
+    },
+    {
+      "name": "unit_balcony_area",
+      "type": "number",
+      "description": "unit_balcony_area",
+      "unit": "sq m"
+    },
+    {
+      "name": "unit_number",
+      "type": "string",
+      "description": "unit_number"
+    },
+    {
+      "name": "unit_parking_number",
+      "type": "string",
+      "description": "unit_parking_number"
+    },
+    {
+      "name": "zone_id",
+      "type": "number",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%dT%H:%M:%S.%fZ",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "property_id"
+}

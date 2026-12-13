@@ -1,0 +1,112 @@
+{
+  "fields": [
+    {
+      "name": "all_monthly_index",
+      "type": "number",
+      "description": "monthly index value of villas & units"
+    },
+    {
+      "name": "all_monthly_price_index",
+      "type": "number",
+      "description": "monthly price-index value of villas & units"
+    },
+    {
+      "name": "all_quarterly_index",
+      "type": "number",
+      "description": "quarterly index value of villas & units"
+    },
+    {
+      "name": "all_quarterly_price_index",
+      "type": "number",
+      "description": "quarterly price-index value of villas & units"
+    },
+    {
+      "name": "all_yearly_index",
+      "type": "number",
+      "description": "yearly index value of villas & units"
+    },
+    {
+      "name": "all_yearly_price_index",
+      "type": "number",
+      "description": "yearly price-index value of villas & units"
+    },
+    {
+      "name": "first_date_of_month",
+      "type": "date",
+      "description": "fist day of the index's month",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "flat_monthly_index",
+      "type": "number",
+      "description": "monthly index value of units"
+    },
+    {
+      "name": "flat_monthly_price_index",
+      "type": "number",
+      "description": "monthly price-index value of units"
+    },
+    {
+      "name": "flat_quarterly_index",
+      "type": "number",
+      "description": "quarterly index value of units"
+    },
+    {
+      "name": "flat_quarterly_price_index",
+      "type": "number",
+      "description": "quarterly price-index value of units"
+    },
+    {
+      "name": "flat_yearly_index",
+      "type": "number",
+      "description": "yearly index value of units"
+    },
+    {
+      "name": "flat_yearly_price_index",
+      "type": "number",
+      "description": "yearly price-index value of units"
+    },
+    {
+      "name": "villa_monthly_index",
+      "type": "number",
+      "description": "monthly index value of villa"
+    },
+    {
+      "name": "villa_monthly_price_index",
+      "type": "number",
+      "description": "monthly price-index value of villa"
+    },
+    {
+      "name": "villa_quarterly_index",
+      "type": "number",
+      "description": "quarterly index value of villa"
+    },
+    {
+      "name": "villa_quarterly_price_index",
+      "type": "number",
+      "description": "quarterly price-index value of villa"
+    },
+    {
+      "name": "villa_yearly_index",
+      "type": "number",
+      "description": "yearly index value of villa"
+    },
+    {
+      "name": "villa_yearly_price_index",
+      "type": "number",
+      "description": "yearly price-index value of villa"
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%d %H:%M:%S.%f",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "first_date_of_month"
+}

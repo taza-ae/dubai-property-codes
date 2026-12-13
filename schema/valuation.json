@@ -1,0 +1,138 @@
+{
+  "fields": [
+    {
+      "name": "actual_area",
+      "type": "number",
+      "description": "actual_area",
+      "unit": "sq m"
+    },
+    {
+      "name": "actual_worth",
+      "type": "number",
+      "description": "actual_worth",
+      "unit": "AED"
+    },
+    {
+      "name": "area_id",
+      "type": "integer",
+      "description": "number generated through the system"
+    },
+    {
+      "name": "area_name_ar",
+      "type": "string",
+      "description": "area_name_ar"
+    },
+    {
+      "name": "area_name_en",
+      "type": "string",
+      "description": "area_name_en"
+    },
+    {
+      "name": "instance_date",
+      "type": "datetime",
+      "format": "%Y-%m-%d %H:%M:%S.%f",
+      "description": "instance_date"
+    },
+    {
+      "name": "procedure_area",
+      "type": "number",
+      "description": "procedure_area",
+      "unit": "sq m"
+    },
+    {
+      "name": "procedure_id",
+      "type": "integer",
+      "description": "number generated through the system",
+      "codeList": "codes/procedure.csv"
+    },
+    {
+      "name": "procedure_name_ar",
+      "type": "string",
+      "description": "procedure_name_ar",
+      "codeList": "codes/procedure.csv"
+    },
+    {
+      "name": "procedure_name_en",
+      "type": "string",
+      "description": "procedure_name_en",
+      "codeList": "codes/procedure.csv"
+    },
+    {
+      "name": "procedure_number",
+      "type": "integer",
+      "description": "procedure_number",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "procedure_year",
+      "type": "integer",
+      "description": "procedure_year",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "property_sub_type_ar",
+      "type": "string",
+      "description": "property_sub_type_ar",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_sub_type_en",
+      "type": "string",
+      "description": "property_sub_type_en",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_sub_type_id",
+      "type": "integer",
+      "description": "property_sub_type_id",
+      "codeList": "codes/property_sub_type.csv"
+    },
+    {
+      "name": "property_total_value",
+      "type": "number",
+      "description": "property_total_value",
+      "unit": "AED"
+    },
+    {
+      "name": "property_type_ar",
+      "type": "string",
+      "description": "property_type_ar",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_type_en",
+      "type": "string",
+      "description": "property_type_en",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "property_type_id",
+      "type": "integer",
+      "description": "property_type_id",
+      "codeList": "codes/property_type.csv"
+    },
+    {
+      "name": "row_status_code",
+      "type": "string",
+      "description": "row_status_code",
+      "codeList": "codes/valuation_status.csv"
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%d %H:%M:%S.%f",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": [
+    "procedure_number",
+    "procedure_year"
+  ]
+}

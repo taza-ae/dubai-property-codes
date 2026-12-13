@@ -1,0 +1,138 @@
+{
+  "fields": [
+    {
+      "name": "budget_year",
+      "type": "integer",
+      "description": "the year in which the service charges were approved",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "management_company_id",
+      "type": "integer",
+      "description": "the id of the company managing the owner association"
+    },
+    {
+      "name": "management_company_name_ar",
+      "type": "string",
+      "description": "the id of the company managing the owner association in arabic",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "management_company_name_en",
+      "type": "string",
+      "description": "the id of the company managing the owner association in english",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "master_community_id",
+      "type": "integer",
+      "description": "master community id of the owner association"
+    },
+    {
+      "name": "master_community_name_ar",
+      "type": "string",
+      "description": "master community of the owner association in arabic"
+    },
+    {
+      "name": "master_community_name_en",
+      "type": "string",
+      "description": "master community of the owner association in english"
+    },
+    {
+      "name": "project_id",
+      "type": "integer",
+      "description": "project id to which the owner association is belong"
+    },
+    {
+      "name": "project_name",
+      "type": "string",
+      "description": "project english name to which the owner association is belong",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "property_group_id",
+      "type": "integer",
+      "description": "owner accosiation id",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "property_group_name_ar",
+      "type": "string",
+      "description": "owner accosiation name in arabic",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "property_group_name_en",
+      "type": "string",
+      "description": "owner accosiation name in english",
+      "mayNamePrivateParties": true
+    },
+    {
+      "name": "service_category_id",
+      "type": "integer",
+      "description": "the category id of the service",
+      "codeList": "codes/service_category.csv",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "service_category_name_ar",
+      "type": "string",
+      "description": "the category id of the service in arabic",
+      "codeList": "codes/service_category.csv"
+    },
+    {
+      "name": "service_category_name_en",
+      "type": "string",
+      "description": "the category id of the service in english",
+      "codeList": "codes/service_category.csv"
+    },
+    {
+      "name": "service_cost",
+      "type": "number",
+      "description": "the service charge per squre feet",
+      "unit": "AED per sq ft"
+    },
+    {
+      "name": "usage_id",
+      "type": "integer",
+      "description": "usage id of the units concerned in the service charges",
+      "codeList": "codes/service_charge_usage.csv",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "usage_name_ar",
+      "type": "string",
+      "description": "usage of the units concerned in the service charges in arabic",
+      "codeList": "codes/service_charge_usage.csv"
+    },
+    {
+      "name": "usage_name_en",
+      "type": "string",
+      "description": "usage of the units concerned in the service charges in english",
+      "codeList": "codes/service_charge_usage.csv"
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%d %H:%M:%S.%f",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": [
+    "budget_year",
+    "property_group_id",
+    "usage_id",
+    "service_category_id"
+  ]
+}

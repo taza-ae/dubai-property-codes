@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "usage_description_arabic",
+      "type": "string",
+      "description": "the list of usages related to the floor - arabic",
+      "codeList": "codes/dm_building_usage.csv"
+    },
+    {
+      "name": "usage_description_english",
+      "type": "string",
+      "description": "the list of usages related to the floor - english",
+      "codeList": "codes/dm_building_usage.csv"
+    },
+    {
+      "name": "usage_id",
+      "type": "number",
+      "description": "primary key of the data set",
+      "codeList": "codes/dm_building_usage.csv",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "load_timestamp",
+      "type": "datetime",
+      "format": "%Y-%m-%d %H:%M:%S.%f",
+      "description": "time the row was loaded to the portal"
+    }
+  ],
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "usage_id"
+}
