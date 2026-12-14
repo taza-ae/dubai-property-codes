@@ -1,0 +1,29 @@
+{
+  "name": "dubai-property-codes",
+  "github": "taza-ae/dubai-property-codes",
+  "doi": "",
+  "title": "Dubai Property Codes (DLD) in English and Arabic",
+  "subtitle": "Every DLD open-data code list in English and Arabic, with schemas",
+  "pretty_name": "Dubai property codes",
+  "licence": {
+    "hf": {
+      "license": "other",
+      "license_name": "dubai-open-data-licence-and-cc-by-4.0",
+      "license_link": "LICENSE.md"
+    },
+    "kaggle": "other",
+    "kaggle_fallback": "other"
+  },
+  "files": ["codes/*.csv", "schema/*.json", "datapackage.json", "NOTES.md", "LICENSE.md", "NOTICE", "CHANGELOG.md", "CITATION.cff"],
+  "kaggle_exclude": ["datapackage.json"],
+  "hf_images": [],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["dubai", "uae", "arabic", "real-estate", "code-lists", "data-dictionary", "frictionless", "table-schema", "open-data", "tabular", "dubai-land-department"],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {"glob": "codes/*.csv", "default": "procedure.csv"}
+  ],
+  "kaggle_keywords": ["real estate", "housing", "tabular", "asia", "arabic"],
+  "notebook_title": "Dubai property codes: starter notebook",
+  "credit_line": "Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes"
+}
