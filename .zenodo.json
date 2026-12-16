@@ -1,7 +1,7 @@
 {
   "title": "Dubai property codes: DLD code lists in English and Arabic, with file schemas",
   "upload_type": "dataset",
-  "description": "<p>Every code list of the Dubai Land Department open data files (transaction groups and procedures, property types and sub-types, Ejari property types and sub-types, usages, rooms, land types, project status, service-charge categories and more) with ids, English and Arabic labels exactly as published, row counts and first and last year seen, plus a Frictionless Table Schema for each DLD file so a fresh download can be validated. Also the Dubai Municipality community numbers (first digit = sector) with the DLD area of each.</p><p>Arranged by Taza (https://taza.ae) from Dubai Land Department, Dubai Municipality, RTA and Dubai Statistics Center open data on the Dubai Data portal, under the portal's Open Data Licence. The Dubai Land Department has not reviewed or endorsed this work.</p>",
+  "description": "<p>Every code list of the Dubai Land Department open data files (transaction groups and procedures, property types and sub-types, Ejari property types and sub-types, usages, rooms, land types, project status, service-charge categories and more) with ids, English and Arabic labels exactly as published, row counts and first and last year seen, plus a Frictionless Table Schema for each DLD file so a fresh download can be validated. Also the Dubai Municipality community numbers (first digit = sector) with the DLD area of each.</p><p>Arranged by Taza (https://taza.ae) from Dubai Land Department, Dubai Municipality, RTA and Dubai Statistics Center open data on the Dubai Data portal, under the portal's Open Data Licence. The Dubai Land Department has not reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "creators": [
     {
       "name": "Taza"
@@ -26,6 +26,21 @@
     {
       "identifier": "https://github.com/taza-ae/dubai-open-property-data",
       "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-property-codes",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/tazaae/dubai-property-codes",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
       "resource_type": "other"
     }
   ]

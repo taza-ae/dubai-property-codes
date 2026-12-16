@@ -5,6 +5,8 @@
 # `ejari_property_sub_type_id`… This dataset by [Taza](https://taza.ae/) gives every code with its English and Arabic
 # label, how many rows carry it and when it was used, plus a schema for each DLD file.
 #
+# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+#
 # GitHub: [taza-ae/dubai-property-codes](https://github.com/taza-ae/dubai-property-codes) ·
 # Prices and rents of each Dubai building: [taza.ae](https://taza.ae/)
 

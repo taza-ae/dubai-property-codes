@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.png" alt="Dubai property codes: every code list of the Dubai Land Department files, in English and Arabic, with a schema for each file. By Taza." width="100%"></a>
+  <a href="https://taza.ae/"><img src="img/cover.png" alt="Dubai property codes: the code lists of the Dubai Land Department files in English and Arabic, with a schema for each file. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai property codes
@@ -10,7 +10,12 @@ service-charge categories and more. Each code comes with its id, its labels exac
 that carry it, and the first and last year it appears. A [Frictionless Table Schema](https://specs.frictionlessdata.io/table-schema/)
 for each DLD file lets you check a fresh download before you count anything.
 
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city.
+
 **[Open the map of Dubai homes](https://taza.ae/)** · [Code lists](codes/) · [Schemas](schema/) · [Notes](NOTES.md) · [Community numbers](#dubai-municipality-community-numbers) · [Field guide to the registers](https://github.com/taza-ae/dubai-open-property-data) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
+
+**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-codes) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-codes) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-property-codes-starter-notebook)
 
 Anyone who loads the DLD files rebuilds these lists by hand: which of some fifty procedures are sales, what
 `ejari_property_sub_type_id` 11 means, how `1 B/R` in the sales file lines up with `1bed room+Hall` in the rent file.
@@ -182,6 +187,29 @@ python3 tools/build_dm_communities.py --lkp-areas lkp_areas_*.csv.gz --dm-map co
 
 The largest file, rent contracts, takes about half an hour to profile on a laptop.
 
+## FAQ
+
+**Which transaction codes are sales?**
+
+Of the 53 procedures in the transactions file, 8 have `is_sale_price` = 1 in [`procedure.csv`](codes/procedure.csv):
+their amount is a price agreed between a seller and a buyer. The rest are mortgages, gifts, lease-to-own and other
+registrations.
+
+**What does ejari_property_sub_type_id 11 mean?**
+
+**Studio**. The other ids, with their Arabic labels and a bedroom count, are in
+[`ejari_property_sub_type.csv`](codes/ejari_property_sub_type.csv).
+
+**What is the 365 in parking zone 365C?**
+
+The Dubai Municipality community number: 365 is Al Qouz Industrial Second. The letter is the tariff. All 241 numbers
+are in [`dm_community.csv`](codes/dm_community.csv).
+
+**Are the labels corrected?**
+
+No. They are kept as published, errors included, so they match the files. What we noticed about a label is in the
+`note` column.
+
 ## What is not here
 
 - No rows of the registers, no prices, rents, yields or any figure of a building.
@@ -211,6 +239,19 @@ For the text of this repository (CC BY 4.0):
 request, not a condition: the licences below are the only terms. The same line is in [`CITATION.cff`](CITATION.cff)
 (GitHub's **Cite this repository** button) and in [`NOTICE`](NOTICE).
 
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_property_codes,
+  author       = {{Taza}},
+  title        = {Dubai property codes: DLD code lists in English and Arabic, with file schemas},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-property-codes}},
+  note         = {Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes}
+}
+```
+
 ## Licence
 
 - `codes/`, `schema/`, `datapackage.json`: adapted from Dubai Land Department, Dubai Municipality, RTA and Dubai
@@ -229,6 +270,17 @@ A missing code, a wrong label or a download that does not validate:
 [open an issue](https://github.com/taza-ae/dubai-property-codes/issues/new/choose) or write to info@taza.ae.
 Releases and what changed in each are in [`CHANGELOG.md`](CHANGELOG.md).
 
-About Taza: [taza.ae](https://taza.ae/) is a free map of Dubai home sale and rent prices, built on open Dubai Land
-Department records. More from us: [research](https://taza.ae/research/) ·
-[the field guide to Dubai's open property data](https://github.com/taza-ae/dubai-open-property-data).
+## More open data from Taza
+
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
+  registers are, what their columns mean and what to watch for
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
+  Arabic, sent to one id
+- [Dubai open data catalogue](https://github.com/taza-ae/dubai-open-data-catalog): the datasets of the Dubai Data
+  portal: who publishes them, what is in them, where they moved
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in English
+  and Arabic, as the laws write them
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [how we count](https://taza.ae/research/) ·
+[the sources of the map](https://taza.ae/data-sources/).

@@ -1,0 +1,389 @@
+{
+ "contract_reg_type.csv": {
+  "description": "Rent contract registration types: new or renewal",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_rent_contracts": "Rows of the open file rent_contracts that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "dm_building_usage.csv": {
+  "description": "Dubai Municipality building usages",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_building_usages_lookup": "Rows of the open file building_usages_lookup that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "dm_community.csv": {
+  "description": "Dubai Municipality community numbers, with the Land Department area of each",
+  "columns": {
+   "community_no": "Dubai Municipality community number, three digits",
+   "sector": "Sector: the first digit of the community number",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "name_source": "Municipality file the names were read from",
+   "dld_area_id": "Dubai Land Department area_id of the community",
+   "dld_area_name_en": "English area name in the Dubai Land Department list",
+   "dld_area_name_ar": "Arabic area name in the Dubai Land Department list",
+   "in_dm_map": "1 if the community is on the Municipality's community map",
+   "rows_dm_buildings": "Rows of the open file dm_buildings that carry the code",
+   "rows_dm_building_permits": "Rows of the open file dm_building_permits that carry the code",
+   "rta_parking_area": "RTA paid-parking area of the community, where there is one",
+   "in_dsc_population": "1 if the Dubai Statistics Center publishes a population figure for it",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "ejari_bus_property_type.csv": {
+  "description": "Ejari business property types",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_rent_contracts": "Rows of the open file rent_contracts that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "ejari_property_sub_type.csv": {
+  "description": "Ejari property sub-types with a bedroom count",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "bedrooms": "Number of bedrooms the code stands for; studio is 0, empty where it is not a home",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_rent_contracts": "Rows of the open file rent_contracts that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "ejari_property_type.csv": {
+  "description": "Ejari property types",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_rent_contracts": "Rows of the open file rent_contracts that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "has_parking.csv": {
+  "description": "Values of the has_parking field",
+  "columns": {
+   "value": "Value of the 0/1 field",
+   "meaning": "What the value means",
+   "rows_transactions": "Rows of the open file transactions that carry the code"
+  }
+ },
+ "is_free_hold.csv": {
+  "description": "Values of the is_free_hold field",
+  "columns": {
+   "value": "Value of the 0/1 field",
+   "meaning": "What the value means",
+   "rows_rent_contracts": "Rows of the open file rent_contracts that carry the code",
+   "rows_units": "Rows of the open file units that carry the code",
+   "rows_buildings": "Rows of the open file buildings that carry the code",
+   "rows_land_registry": "Rows of the open file land_registry that carry the code"
+  }
+ },
+ "land_type.csv": {
+  "description": "Land types (zoning)",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_units": "Rows of the open file units that carry the code",
+   "rows_buildings": "Rows of the open file buildings that carry the code",
+   "rows_land_registry": "Rows of the open file land_registry that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "parking_allocation_type.csv": {
+  "description": "Parking allocation types",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_units": "Rows of the open file units that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "procedure.csv": {
+  "description": "Procedures (transaction types), with a flag for real sale prices",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "trans_group_id": "Transaction group of the procedure: see trans_group.csv",
+   "family": "Family of the procedure: sale, mortgage, gift, lease to own and others",
+   "right": "Ownership or usufruct",
+   "step": "Step of the registration: pre-registration, final, delayed, modification and others",
+   "is_sale_price": "1 where the amount is a price agreed between a seller and a buyer, otherwise 0",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_transactions": "Rows of the open file transactions that carry the code",
+   "rows_valuation": "Rows of the open file valuation that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "project_classification.csv": {
+  "description": "Project classifications",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_projects": "Rows of the open file projects that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "project_status.csv": {
+  "description": "Project statuses",
+  "columns": {
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_projects": "Rows of the open file projects that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "project_type.csv": {
+  "description": "Project types",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_projects": "Rows of the open file projects that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "property_sub_type.csv": {
+  "description": "Property sub-types",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_transactions": "Rows of the open file transactions that carry the code",
+   "rows_units": "Rows of the open file units that carry the code",
+   "rows_buildings": "Rows of the open file buildings that carry the code",
+   "rows_land_registry": "Rows of the open file land_registry that carry the code",
+   "rows_valuation": "Rows of the open file valuation that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "property_type.csv": {
+  "description": "Property types",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_transactions": "Rows of the open file transactions that carry the code",
+   "rows_units": "Rows of the open file units that carry the code",
+   "rows_buildings": "Rows of the open file buildings that carry the code",
+   "rows_land_registry": "Rows of the open file land_registry that carry the code",
+   "rows_valuation": "Rows of the open file valuation that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "property_usage.csv": {
+  "description": "Property usages",
+  "columns": {
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_transactions": "Rows of the open file transactions that carry the code",
+   "rows_rent_contracts": "Rows of the open file rent_contracts that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "reg_type.csv": {
+  "description": "Registration types: off-plan or existing",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_transactions": "Rows of the open file transactions that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "rooms.csv": {
+  "description": "Room labels with a bedroom count",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "bedrooms": "Number of bedrooms the code stands for; studio is 0, empty where it is not a home",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_transactions": "Rows of the open file transactions that carry the code",
+   "rows_units": "Rows of the open file units that carry the code",
+   "rows_buildings": "Rows of the open file buildings that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "service_category.csv": {
+  "description": "Service-charge categories",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_oa_service_charges": "Rows of the open file oa_service_charges that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "service_charge_usage.csv": {
+  "description": "Usages in the service-charge register",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_oa_service_charges": "Rows of the open file oa_service_charges that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "tenant_type.csv": {
+  "description": "Tenant types: person or authority",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_rent_contracts": "Rows of the open file rent_contracts that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "trans_group.csv": {
+  "description": "Transaction groups: sales, mortgages, gifts",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_transactions": "Rows of the open file transactions that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "valuation_status.csv": {
+  "description": "Valuation statuses",
+  "columns": {
+   "name_en": "English label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_valuation": "Rows of the open file valuation that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "zoning_authority.csv": {
+  "description": "Zoning authorities of projects",
+  "columns": {
+   "id": "Code as written in the Dubai Land Department files",
+   "name_en": "English label exactly as published",
+   "name_ar": "Arabic label exactly as published",
+   "registers": "Open files in which the code appears, separated by semicolons",
+   "rows_projects": "Rows of the open file projects that carry the code",
+   "first_seen": "First year of the file's own date with this code",
+   "last_seen": "Last year of the file's own date with this code",
+   "note": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+  }
+ },
+ "building_usages_lookup.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file building_usages_lookup"
+ },
+ "buildings.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file buildings"
+ },
+ "land_registry.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file land_registry"
+ },
+ "lkp_areas.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file lkp_areas"
+ },
+ "oa_service_charges.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file oa_service_charges"
+ },
+ "projects.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file projects"
+ },
+ "rent_contracts.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file rent_contracts"
+ },
+ "residential_sale_index.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file residential_sale_index"
+ },
+ "transactions.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file transactions"
+ },
+ "units.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file units"
+ },
+ "valuation.json": {
+  "description": "Frictionless Table Schema of the Dubai Land Department file valuation"
+ },
+ "NOTES.md": {
+  "description": "Notes on the data and its cleaning"
+ },
+ "LICENSE.md": {
+  "description": "Licence of the tables and of the source records"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each edition"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ }
+}

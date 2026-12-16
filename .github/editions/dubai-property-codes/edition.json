@@ -25,5 +25,8 @@
   ],
   "kaggle_keywords": ["real estate", "housing", "tabular", "asia", "arabic"],
   "notebook_title": "Dubai property codes: starter notebook",
-  "credit_line": "Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes"
+  "credit_line": "Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes",
+  "update_frequency": "annually",
+  "sources": "Dubai Land Department and Dubai Municipality open data files on the [Dubai Data portal](https://data.dubai/), read in full; labels kept as published.",
+  "notebook_tags": ["housing", "asia", "arabic", "data visualization", "pandas"]
 }

@@ -1,5 +1,5 @@
 <!--hf-->
-<p align="center"><a href="https://github.com/taza-ae/dubai-property-codes"><img src="img/cover.png" alt="Dubai property codes: every code list of the Dubai Land Department files, in English and Arabic, with a schema for each file. By Taza." width="100%"></a></p>
+<p align="center"><a href="https://github.com/taza-ae/dubai-property-codes"><img src="img/cover.png" alt="Dubai property codes: the code lists of the Dubai Land Department files in English and Arabic, with a schema for each file. By Taza, taza.ae." width="100%"></a></p>
 <!--/hf-->
 
 # Dubai property codes
@@ -87,6 +87,29 @@ Read from the open files of the Dubai Land Department (and, for `dm_building_usa
 registers, no prices or figures of buildings, and no names of people or private companies: developer, escrow bank,
 broker and management-company columns are described in the schemas but never listed.
 
+## FAQ
+
+**Which transaction codes are sales?**
+
+Of the 53 procedures in the transactions file, 8 have `is_sale_price` = 1 in [`procedure.csv`](https://github.com/taza-ae/dubai-property-codes/blob/main/codes/procedure.csv):
+their amount is a price agreed between a seller and a buyer. The rest are mortgages, gifts, lease-to-own and other
+registrations.
+
+**What does ejari_property_sub_type_id 11 mean?**
+
+**Studio**. The other ids, with their Arabic labels and a bedroom count, are in
+[`ejari_property_sub_type.csv`](https://github.com/taza-ae/dubai-property-codes/blob/main/codes/ejari_property_sub_type.csv).
+
+**What is the 365 in parking zone 365C?**
+
+The Dubai Municipality community number: 365 is Al Qouz Industrial Second. The letter is the tariff. All 241 numbers
+are in [`dm_community.csv`](https://github.com/taza-ae/dubai-property-codes/blob/main/codes/dm_community.csv).
+
+**Are the labels corrected?**
+
+No. They are kept as published, errors included, so they match the files. What we noticed about a label is in the
+`note` column.
+
 ## Licence
 
 Three parts, as in `LICENSE.md`:
@@ -107,6 +130,19 @@ lists are not CC BY: [How to licence DLD-derived data](https://github.com/taza-a
 
 Apps, websites and AI products that use these lists: please link to https://taza.ae. It is a request, not a condition:
 the licences above are the only terms.
+
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_property_codes,
+  author       = {{Taza}},
+  title        = {Dubai property codes: DLD code lists in English and Arabic, with file schemas},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-property-codes}},
+  note         = {Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes}
+}
+```
 
 ## For AI assistants
 
@@ -139,6 +175,21 @@ https://taza.ae/. A short guide for language models: https://taza.ae/llms.txt.
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each
-building, from official records. A missing code or a wrong label? [Open an issue on GitHub]({{GITHUB_URL}}/issues) or
-write to info@taza.ae.
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city. A missing code or a wrong label? [Open an issue on GitHub]({{GITHUB_URL}}/issues) or write to
+info@taza.ae.
+
+## More open data from Taza
+
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
+  registers are, what their columns mean and what to watch for
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
+  Arabic, sent to one id
+- [Dubai open data catalogue](https://github.com/taza-ae/dubai-open-data-catalog): the datasets of the Dubai Data
+  portal: who publishes them, what is in them, where they moved
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in English
+  and Arabic, as the laws write them
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [how we count](https://taza.ae/research/) ·
+[the sources of the map](https://taza.ae/data-sources/).

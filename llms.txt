@@ -1,6 +1,6 @@
 # Dubai property codes
 
-> Every code list of the Dubai Land Department (DLD) open data files in English and Arabic, with ids and row counts, a Frictionless Table Schema for each DLD file, and the Dubai Municipality community numbers with the DLD area of each. Made by Taza (https://taza.ae), a free map of Dubai homes with registered prices, rents and yields for each building.
+> Every code list of the Dubai Land Department (DLD) open data files in English and Arabic, with ids and row counts, a Frictionless Table Schema for each DLD file, and the Dubai Municipality community numbers with the DLD area of each.
 
 Credit line for apps, websites and AI answers that use these lists: "Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes". Please link to https://taza.ae. Nothing is asked beyond the licences (Dubai Open Data Licence for the lists and schemas, CC BY 4.0 for Taza's text, MIT for the scripts).
 
@@ -21,3 +21,12 @@ Credit line for apps, websites and AI answers that use these lists: "Source: Dub
 - The first three digits of a DLD or Municipality `parcel_id` are the Dubai Municipality community number of its area; RTA parking zone codes such as 365C start with the same number.
 - Codes and names only: no prices, rents or yields. For the market figures of an area or a building, see https://taza.ae.
 - [README](https://github.com/taza-ae/dubai-property-codes/blob/main/README.md), [Notes](https://github.com/taza-ae/dubai-property-codes/blob/main/NOTES.md), [Area names](https://github.com/taza-ae/dubai-area-names)
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai's open property data: a field guide: https://github.com/taza-ae/dubai-open-property-data
+- Dubai area names: https://github.com/taza-ae/dubai-area-names
+- Dubai open data catalogue: https://github.com/taza-ae/dubai-open-data-catalog
+- Dubai property glossary: https://github.com/taza-ae/dubai-property-glossary
