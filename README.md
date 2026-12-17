@@ -4,6 +4,8 @@
 
 # Dubai property codes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319159.svg)](https://doi.org/10.5281/zenodo.25319159)
+
 Every code list of the Dubai Land Department (DLD) open data files, in English and Arabic: transaction groups and
 procedures, property types and sub-types, Ejari property types and sub-types, usages, rooms, land types, project status,
 service-charge categories and more. Each code comes with its id, its labels exactly as published, the number of rows
@@ -15,7 +17,7 @@ about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Code lists](codes/) · [Schemas](schema/) · [Notes](NOTES.md) · [Community numbers](#dubai-municipality-community-numbers) · [Field guide to the registers](https://github.com/taza-ae/dubai-open-property-data) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
 
-**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-codes) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-codes) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-property-codes-starter-notebook)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319159) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-codes) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-codes) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-property-codes-starter-notebook)
 
 Anyone who loads the DLD files rebuilds these lists by hand: which of some fifty procedures are sales, what
 `ejari_property_sub_type_id` 11 means, how `1 B/R` in the sales file lines up with `1bed room+Hall` in the rent file.
@@ -248,6 +250,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-property-codes}},
+  doi          = {10.5281/zenodo.25319159},
   note         = {Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes}
 }
 ```
