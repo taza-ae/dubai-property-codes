@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-property-codes"><img src="img/cover.png" alt="Dubai property codes: the code lists of the Dubai Land Department files in English and Arabic, with a schema for each file. By Taza, taza.ae." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai property codes
@@ -11,6 +13,7 @@ that carry it, and the first and last year it appears. A [Frictionless Table Sch
 for each DLD file lets you check a fresh download before you count anything.
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-property-codes)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-property-codes)<!--/kaggle-->
 · [Area names](https://github.com/taza-ae/dubai-area-names) · [Field guide to the registers](https://github.com/taza-ae/dubai-open-property-data)
 
@@ -140,6 +143,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-property-codes}},
+  doi          = {{{DOI}}},
   note         = {Source: Dubai Land Department open data, arranged by Taza (https://taza.ae), dubai-property-codes}
 }
 ```
