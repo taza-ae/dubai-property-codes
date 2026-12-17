@@ -272,15 +272,15 @@ Releases and what changed in each are in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## More open data from Taza
 
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
-  registers are, what their columns mean and what to watch for
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
-  Arabic, sent to one id
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the
+  official registers are, what their columns mean and what to watch for
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
+  and Arabic, sent to one id
 - [Dubai open data catalogue](https://github.com/taza-ae/dubai-open-data-catalog): the datasets of the Dubai Data
   portal: who publishes them, what is in them, where they moved
-- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in English
-  and Arabic, as the laws write them
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
+  English and Arabic, as the laws write them
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [how we count](https://taza.ae/research/) ·
 [the sources of the map](https://taza.ae/data-sources/).
