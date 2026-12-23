@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.png" alt="Dubai property codes: the code lists of the Dubai Land Department files in English and Arabic, with a schema for each file. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-codes&utm_content=readme-cover"><img src="img/cover.png" alt="Dubai property codes: the code lists of the Dubai Land Department files in English and Arabic, with a schema for each file. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai property codes
@@ -12,7 +12,7 @@ service-charge categories and more. Each code comes with its id, its labels exac
 that carry it, and the first and last year it appears. A [Frictionless Table Schema](https://specs.frictionlessdata.io/table-schema/)
 for each DLD file lets you check a fresh download before you count anything.
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-codes&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Code lists](codes/) · [Schemas](schema/) · [Notes](NOTES.md) · [Community numbers](#dubai-municipality-community-numbers) · [Field guide to the registers](https://github.com/taza-ae/dubai-open-property-data) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
@@ -283,7 +283,7 @@ Releases and what changed in each are in [`CHANGELOG.md`](CHANGELOG.md).
   portal: who publishes them, what is in them, where they moved
 - [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
   English and Arabic, as the laws write them
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-codes&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On the map at taza.ae: [how we count](https://taza.ae/research/) ·
-[the sources of the map](https://taza.ae/data-sources/).
+On the map at taza.ae: [how we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-codes&utm_content=readme) ·
+[the sources of the map](https://taza.ae/data-sources/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-codes&utm_content=readme).
