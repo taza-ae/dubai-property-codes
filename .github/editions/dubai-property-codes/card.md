@@ -94,9 +94,9 @@ broker and management-company columns are described in the schemas but never lis
 
 **Which transaction codes are sales?**
 
-Of the 53 procedures in the transactions file, 8 have `is_sale_price` = 1 in [`procedure.csv`](https://github.com/taza-ae/dubai-property-codes/blob/main/codes/procedure.csv):
-their amount is a price agreed between a seller and a buyer. The rest are mortgages, gifts, lease-to-own and other
-registrations.
+Of the 53 procedures in [`procedure.csv`](https://github.com/taza-ae/dubai-property-codes/blob/main/codes/procedure.csv), 52 are in the transactions file and one, Property
+Evaluation, only in the valuation file. 8 have `is_sale_price` = 1: their amount is a price agreed between a seller and
+a buyer. The rest are mortgages, gifts, lease-to-own and other registrations.
 
 **What does ejari_property_sub_type_id 11 mean?**
 
