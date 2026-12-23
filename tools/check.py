@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
 """Checks on the code lists. Standard library only.
 
+    python3 tools/check.py                         # what needs no outside file; this is what runs on every push
     python3 tools/check.py profile.json            # the tables in codes/ agree with a profile of the files
     python3 tools/check.py --diff OLD_DIR NEW_DIR  # what changed between two releases of codes/
 
-The first form checks: every row of every list comes from the files byte for byte; the row counts of a list add up
+The second form checks: every row of every list comes from the files byte for byte; the row counts of a list add up
 to the row count of each file it is read from; no column that names private parties became a list; and in
 dm_community.csv each community number and each DLD area appears once.
-The second form prints new codes, codes that left, renamed labels and big changes in row counts.
+The third form prints new codes, codes that left, renamed labels and big changes in row counts.
+With no argument: datapackage.json lists exactly the files in codes/, every list is UTF-8 without a byte-order
+mark and has no repeated row, no column names private parties, every codeList in schema/ points to a list that
+exists, and the checks on dm_community.csv.
 """
 import csv, glob, json, os, sys, collections
 
@@ -56,6 +60,36 @@ def check_dm_community():
             print(f'FAIL dm_community: {r["community_no"]} has sector {r["sector"]}'); bad += 1
     return bad
 
+def check_tree():
+    from build_codes import PRIVATE
+    bad = check_dm_community()
+    lists = sorted(glob.glob(os.path.join(REPO, 'codes', '*.csv')))
+    with open(os.path.join(REPO, 'datapackage.json'), encoding='utf-8') as fh: package = json.load(fh)
+    if sorted(r['path'] for r in package['resources']) != ['codes/' + os.path.basename(p) for p in lists]:
+        print('FAIL datapackage.json does not list exactly the files in codes/'); bad += 1
+    for path in lists:
+        name = os.path.basename(path)
+        with open(path, 'rb') as fh: raw = fh.read()
+        if raw.startswith(b'\xef\xbb\xbf'): print(f'FAIL {name}: has a byte-order mark'); bad += 1
+        try: raw.decode('utf-8')
+        except UnicodeDecodeError: print(f'FAIL {name}: not UTF-8'); bad += 1; continue
+        rows = read(path)
+        if not rows: print(f'FAIL {name}: no rows'); bad += 1; continue
+        twice = [k for k, n in collections.Counter(tuple(r.values()) for r in rows).items() if n > 1]
+        if twice: print(f'FAIL {name}: a row repeats: {twice[0]}'); bad += 1
+        for h in rows[0]:
+            if h in PRIVATE: print(f'FAIL {name}: column {h} names private parties'); bad += 1
+    pointers = 0
+    for path in sorted(glob.glob(os.path.join(REPO, 'schema', '*.json'))):
+        with open(path, encoding='utf-8') as fh: fields = json.load(fh)['fields']
+        for f in fields:
+            if 'codeList' in f:
+                pointers += 1
+                if not os.path.isfile(os.path.join(REPO, f['codeList'])):
+                    print(f'FAIL schema/{os.path.basename(path)}: {f["name"]} points to {f["codeList"]}, which is missing'); bad += 1
+    print('checks failed:', bad) if bad else print(f'{len(lists)} lists, {pointers} code list pointers: all checks passed')
+    return bad
+
 def key(r): return (r.get('id', ''), r.get('name_en', ''), r.get('name_ar', ''))
 
 def diff(old, new):
@@ -78,4 +112,5 @@ def diff(old, new):
 if __name__ == '__main__':
     if len(sys.argv) == 4 and sys.argv[1] == '--diff': diff(sys.argv[2], sys.argv[3])
     elif len(sys.argv) == 2: sys.exit(1 if check_profile(sys.argv[1]) else 0)
+    elif len(sys.argv) == 1: sys.exit(1 if check_tree() else 0)
     else: print(__doc__); sys.exit(2)
