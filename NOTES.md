@@ -127,8 +127,9 @@ What to watch for:
 3. **888** is "Non registered parcel" in the building register (14,238 rows), while the DLD list gives 888 to Universe
    Islands.
 4. **Numbers without a shape.** Eight numbers in the DLD list (301, 451, 500, 600, 888, 900, 916, 918) have no shape in
-   the community map of this edition; four of them get a name from the building register.
+   the community map of this edition; five of them get a name from the building register (for 888 that name is
+   "Non registered parcel").
 5. **Numbers without a name.** Ten numbers have no name in any file: 236, 237, 301, 341, 451, 500, 630, 700, 799, 800.
    Most are used only by a handful of buildings and permits.
-6. **Two Ras Al Khor.** The map has both 411 and 413 named RAS AL KHOR; only 413 is in the DLD list. 411 and 414
-   (AL KHAIRAN FIRST) have no DLD area.
+6. **Two Ras Al Khor.** Both 411 and 413 are named RAS AL KHOR: 413 on the map, 411 only in the building register.
+   Only 413 is in the DLD list. 411 and 414 (AL KHAIRAN FIRST) have no DLD area and no shape on the map.
