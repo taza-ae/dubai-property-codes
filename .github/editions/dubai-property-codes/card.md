@@ -38,6 +38,7 @@ Synced from GitHub release [{{REF}}]({{RELEASE_URL}}); what changed in each rele
 | `project_status.csv`, `project_type.csv`, `project_classification.csv` | Projects | {{ROWS:codes/project_status.csv}}, {{ROWS:codes/project_type.csv}}, {{ROWS:codes/project_classification.csv}} |
 | `service_category.csv`, `service_charge_usage.csv` | Owners' association service charges | {{ROWS:codes/service_category.csv}}, {{ROWS:codes/service_charge_usage.csv}} |
 | `dm_building_usage.csv` | Dubai Municipality building usage | {{ROWS:codes/dm_building_usage.csv}} |
+| `dm_community.csv` | Dubai Municipality community number, with the DLD area it belongs to | {{ROWS:codes/dm_community.csv}} |
 | and more | Registration type, parking allocation, valuation status, zoning authority, two 0/1 fields | |
 
 Columns, where they apply: `id`, `name_en`, `name_ar`, `registers`, `rows_<file>`, `first_seen`, `last_seen`, `note`,
@@ -85,10 +86,11 @@ The full list, with counts, is in `NOTES.md`.
 
 ## Where it comes from
 
-Read from the open files of the Dubai Land Department (and, for `dm_building_usage.csv`, Dubai Municipality) on the
-[Dubai Data portal](https://data.dubai/), with column descriptions from the portal's data catalogue. No rows of the
-registers, no prices or figures of buildings, and no names of people or private companies: developer, escrow bank,
-broker and management-company columns are described in the schemas but never listed.
+Read from the open files of the Dubai Land Department on the [Dubai Data portal](https://data.dubai/);
+`dm_building_usage.csv` is from Dubai Municipality, and `dm_community.csv` combines Dubai Land Department, Dubai
+Municipality, RTA and Dubai Statistics Center files. Column descriptions are from the portal's data catalogue. No rows
+of the registers, no prices or figures of buildings, and no names of people or private companies: developer, escrow
+bank, broker and management-company columns are described in the schemas but never listed.
 
 ## FAQ
 
@@ -117,10 +119,11 @@ No. They are kept as published, errors included, so they match the files. What w
 
 Three parts, as in `LICENSE.md`:
 
-- **The code lists and schemas** are adapted from Dubai Land Department and Dubai Municipality open data and are shared
-  under the same **Dubai Open Data Licence** of the [Dubai Data portal](https://data.dubai/), as that licence asks of
-  adapted material: free use, commercial included; credit the Dubai Land Department and link to the original where you
-  can; do not suggest the publisher endorses your work.
+- **The code lists and schemas** are adapted from Dubai Land Department, Dubai Municipality, RTA and Dubai Statistics
+  Center open data and are shared under the same **Dubai Open Data Licence** of the
+  [Dubai Data portal](https://data.dubai/), as that licence asks of adapted material: free use, commercial included;
+  credit the Dubai Land Department and link to the original where you can; do not suggest the publisher endorses your
+  work.
 - **The text** (`NOTES.md`, `CHANGELOG.md`, this card) is Taza's, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **The scripts** on GitHub are MIT.
 
