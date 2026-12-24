@@ -38,152 +38,1422 @@
     {
       "name": "trans-group",
       "path": "codes/trans_group.csv",
+      "description": "Transaction groups: sales, mortgages, gifts",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_transactions",
+            "type": "integer",
+            "description": "Rows of the open file transactions that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "procedure",
       "path": "codes/procedure.csv",
+      "description": "Procedures (transaction types), with a flag for real sale prices",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "trans_group_id",
+            "type": "string",
+            "description": "Transaction group of the procedure: see trans_group.csv"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Family of the procedure: sale, mortgage, gift, lease to own and others"
+          },
+          {
+            "name": "right",
+            "type": "string",
+            "description": "Ownership or usufruct"
+          },
+          {
+            "name": "step",
+            "type": "string",
+            "description": "Step of the registration: pre-registration, final, delayed, modification and others"
+          },
+          {
+            "name": "is_sale_price",
+            "type": "integer",
+            "description": "1 where the amount is a price agreed between a seller and a buyer, otherwise 0"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_transactions",
+            "type": "integer",
+            "description": "Rows of the open file transactions that carry the code"
+          },
+          {
+            "name": "rows_valuation",
+            "type": "integer",
+            "description": "Rows of the open file valuation that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "property-type",
       "path": "codes/property_type.csv",
+      "description": "Property types",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_transactions",
+            "type": "integer",
+            "description": "Rows of the open file transactions that carry the code"
+          },
+          {
+            "name": "rows_units",
+            "type": "integer",
+            "description": "Rows of the open file units that carry the code"
+          },
+          {
+            "name": "rows_buildings",
+            "type": "integer",
+            "description": "Rows of the open file buildings that carry the code"
+          },
+          {
+            "name": "rows_land_registry",
+            "type": "integer",
+            "description": "Rows of the open file land_registry that carry the code"
+          },
+          {
+            "name": "rows_valuation",
+            "type": "integer",
+            "description": "Rows of the open file valuation that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "property-sub-type",
       "path": "codes/property_sub_type.csv",
+      "description": "Property sub-types",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_transactions",
+            "type": "integer",
+            "description": "Rows of the open file transactions that carry the code"
+          },
+          {
+            "name": "rows_units",
+            "type": "integer",
+            "description": "Rows of the open file units that carry the code"
+          },
+          {
+            "name": "rows_buildings",
+            "type": "integer",
+            "description": "Rows of the open file buildings that carry the code"
+          },
+          {
+            "name": "rows_land_registry",
+            "type": "integer",
+            "description": "Rows of the open file land_registry that carry the code"
+          },
+          {
+            "name": "rows_valuation",
+            "type": "integer",
+            "description": "Rows of the open file valuation that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "property-usage",
       "path": "codes/property_usage.csv",
+      "description": "Property usages",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_transactions",
+            "type": "integer",
+            "description": "Rows of the open file transactions that carry the code"
+          },
+          {
+            "name": "rows_rent_contracts",
+            "type": "integer",
+            "description": "Rows of the open file rent_contracts that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "reg-type",
       "path": "codes/reg_type.csv",
+      "description": "Registration types: off-plan or existing",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_transactions",
+            "type": "integer",
+            "description": "Rows of the open file transactions that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "rooms",
       "path": "codes/rooms.csv",
+      "description": "Room labels with a bedroom count",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "bedrooms",
+            "type": "integer",
+            "description": "Number of bedrooms the code stands for; studio is 0, empty where it is not a home"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_transactions",
+            "type": "integer",
+            "description": "Rows of the open file transactions that carry the code"
+          },
+          {
+            "name": "rows_units",
+            "type": "integer",
+            "description": "Rows of the open file units that carry the code"
+          },
+          {
+            "name": "rows_buildings",
+            "type": "integer",
+            "description": "Rows of the open file buildings that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "land-type",
       "path": "codes/land_type.csv",
+      "description": "Land types (zoning)",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_units",
+            "type": "integer",
+            "description": "Rows of the open file units that carry the code"
+          },
+          {
+            "name": "rows_buildings",
+            "type": "integer",
+            "description": "Rows of the open file buildings that carry the code"
+          },
+          {
+            "name": "rows_land_registry",
+            "type": "integer",
+            "description": "Rows of the open file land_registry that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "parking-allocation-type",
       "path": "codes/parking_allocation_type.csv",
+      "description": "Parking allocation types",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_units",
+            "type": "integer",
+            "description": "Rows of the open file units that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "contract-reg-type",
       "path": "codes/contract_reg_type.csv",
+      "description": "Rent contract registration types: new or renewal",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_rent_contracts",
+            "type": "integer",
+            "description": "Rows of the open file rent_contracts that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "ejari-bus-property-type",
       "path": "codes/ejari_bus_property_type.csv",
+      "description": "Ejari business property types",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_rent_contracts",
+            "type": "integer",
+            "description": "Rows of the open file rent_contracts that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "ejari-property-type",
       "path": "codes/ejari_property_type.csv",
+      "description": "Ejari property types",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_rent_contracts",
+            "type": "integer",
+            "description": "Rows of the open file rent_contracts that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "ejari-property-sub-type",
       "path": "codes/ejari_property_sub_type.csv",
+      "description": "Ejari property sub-types with a bedroom count",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "bedrooms",
+            "type": "integer",
+            "description": "Number of bedrooms the code stands for; studio is 0, empty where it is not a home"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_rent_contracts",
+            "type": "integer",
+            "description": "Rows of the open file rent_contracts that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "tenant-type",
       "path": "codes/tenant_type.csv",
+      "description": "Tenant types: person or authority",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_rent_contracts",
+            "type": "integer",
+            "description": "Rows of the open file rent_contracts that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "project-status",
       "path": "codes/project_status.csv",
+      "description": "Project statuses",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_projects",
+            "type": "integer",
+            "description": "Rows of the open file projects that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "project-classification",
       "path": "codes/project_classification.csv",
+      "description": "Project classifications",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_projects",
+            "type": "integer",
+            "description": "Rows of the open file projects that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "project-type",
       "path": "codes/project_type.csv",
+      "description": "Project types",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_projects",
+            "type": "integer",
+            "description": "Rows of the open file projects that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "zoning-authority",
       "path": "codes/zoning_authority.csv",
+      "description": "Zoning authorities of projects",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_projects",
+            "type": "integer",
+            "description": "Rows of the open file projects that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "valuation-status",
       "path": "codes/valuation_status.csv",
+      "description": "Valuation statuses",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_valuation",
+            "type": "integer",
+            "description": "Rows of the open file valuation that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "service-category",
       "path": "codes/service_category.csv",
+      "description": "Service-charge categories",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_oa_service_charges",
+            "type": "integer",
+            "description": "Rows of the open file oa_service_charges that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "service-charge-usage",
       "path": "codes/service_charge_usage.csv",
+      "description": "Usages in the service-charge register",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_oa_service_charges",
+            "type": "integer",
+            "description": "Rows of the open file oa_service_charges that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "integer",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "dm-building-usage",
       "path": "codes/dm_building_usage.csv",
+      "description": "Dubai Municipality building usages",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Code as written in the Dubai Land Department files"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "registers",
+            "type": "string",
+            "description": "Open files in which the code appears, separated by semicolons"
+          },
+          {
+            "name": "rows_building_usages_lookup",
+            "type": "integer",
+            "description": "Rows of the open file building_usages_lookup that carry the code"
+          },
+          {
+            "name": "first_seen",
+            "type": "string",
+            "description": "First year of the file's own date with this code"
+          },
+          {
+            "name": "last_seen",
+            "type": "string",
+            "description": "Last year of the file's own date with this code"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "has-parking",
       "path": "codes/has_parking.csv",
+      "description": "Values of the has_parking field",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Value of the 0/1 field"
+          },
+          {
+            "name": "meaning",
+            "type": "string",
+            "description": "What the value means"
+          },
+          {
+            "name": "rows_transactions",
+            "type": "integer",
+            "description": "Rows of the open file transactions that carry the code"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "is-free-hold",
       "path": "codes/is_free_hold.csv",
+      "description": "Values of the is_free_hold field",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Value of the 0/1 field"
+          },
+          {
+            "name": "meaning",
+            "type": "string",
+            "description": "What the value means"
+          },
+          {
+            "name": "rows_rent_contracts",
+            "type": "integer",
+            "description": "Rows of the open file rent_contracts that carry the code"
+          },
+          {
+            "name": "rows_units",
+            "type": "integer",
+            "description": "Rows of the open file units that carry the code"
+          },
+          {
+            "name": "rows_buildings",
+            "type": "integer",
+            "description": "Rows of the open file buildings that carry the code"
+          },
+          {
+            "name": "rows_land_registry",
+            "type": "integer",
+            "description": "Rows of the open file land_registry that carry the code"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "name": "dm-community",
       "path": "codes/dm_community.csv",
+      "description": "Dubai Municipality community numbers, with the Land Department area of each",
       "format": "csv",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "community_no",
+            "type": "integer",
+            "description": "Dubai Municipality community number, three digits"
+          },
+          {
+            "name": "sector",
+            "type": "integer",
+            "description": "Sector: the first digit of the community number"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "English label exactly as published"
+          },
+          {
+            "name": "name_ar",
+            "type": "string",
+            "description": "Arabic label exactly as published"
+          },
+          {
+            "name": "name_source",
+            "type": "string",
+            "description": "Municipality file the names were read from"
+          },
+          {
+            "name": "dld_area_id",
+            "type": "integer",
+            "description": "Dubai Land Department area_id of the community"
+          },
+          {
+            "name": "dld_area_name_en",
+            "type": "string",
+            "description": "English area name in the Dubai Land Department list"
+          },
+          {
+            "name": "dld_area_name_ar",
+            "type": "string",
+            "description": "Arabic area name in the Dubai Land Department list"
+          },
+          {
+            "name": "in_dm_map",
+            "type": "integer",
+            "description": "1 if the community is on the Municipality's community map"
+          },
+          {
+            "name": "rows_dm_buildings",
+            "type": "integer",
+            "description": "Rows of the open file dm_buildings that carry the code"
+          },
+          {
+            "name": "rows_dm_building_permits",
+            "type": "integer",
+            "description": "Rows of the open file dm_building_permits that carry the code"
+          },
+          {
+            "name": "rta_parking_area",
+            "type": "string",
+            "description": "RTA paid-parking area of the community, where there is one"
+          },
+          {
+            "name": "in_dsc_population",
+            "type": "integer",
+            "description": "1 if the Dubai Statistics Center publishes a population figure for it"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "What we noticed about the label: missing Arabic, two labels for one id, stray spaces"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     }
   ]
 }

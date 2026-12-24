@@ -288,15 +288,10 @@ def main():
     PROFILE_CODES.update(CODES)
     lists = build_lists(prof, out)
     made = build_schemas(prof, catalogue(cat_path), out)
-    # data package: the code lists as resources (their own simple schemas inferred by frictionless) + file schemas
-    res = [{'name': n.replace('_', '-'), 'path': f'codes/{n}.csv', 'format': 'csv', 'encoding': 'utf-8'} for n in lists]
-    dp = {'name': 'dubai-property-codes', 'title': 'Dubai property codes: DLD code lists in English and Arabic, with file schemas',
-          'homepage': 'https://github.com/taza-ae/dubai-property-codes',
-          'licenses': [{'name': 'Dubai Open Data Licence', 'path': 'https://data.dubai/', 'title': 'Open Data Licence of the Dubai Data portal'}],
-          'sources': [{'title': 'Dubai Land Department open data on the Dubai Data portal', 'path': 'https://data.dubai/'}],
-          'contributors': [{'title': 'Taza', 'path': 'https://taza.ae/', 'role': 'author'}],
-          'resources': res}
-    write_if_changed(os.path.join(out, 'datapackage.json'), json.dumps(dp, ensure_ascii=False, indent=2) + '\n')
+    # data package: every code list with its description and columns; the texts are in .github/editions/.../columns.json
+    if out == os.path.dirname(os.path.dirname(os.path.abspath(__file__))):
+        import build_datapackage
+        write_if_changed(os.path.join(out, 'datapackage.json'), build_datapackage.text(out))
     summary = {'files': {f: {'rows': prof[f]['rows'], 'parts': prof[f]['parts'], 'bad_rows': prof[f].get('bad_rows', [])} for f in made},
                'lists': {n: len(v[2]) for n, v in lists.items()}}
     print(json.dumps(summary, indent=1))

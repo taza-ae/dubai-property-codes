@@ -9,7 +9,8 @@ The second form checks: every row of every list comes from the files byte for by
 to the row count of each file it is read from; no column that names private parties became a list; and in
 dm_community.csv each community number and each DLD area appears once.
 The third form prints new codes, codes that left, renamed labels and big changes in row counts.
-With no argument: datapackage.json lists exactly the files in codes/, every list is UTF-8 without a byte-order
+With no argument: datapackage.json is what tools/build_datapackage.py writes, with every file in codes/ and every column
+described, every list is UTF-8 without a byte-order
 mark and has no repeated row, no column names private parties, every codeList in schema/ points to a list that
 exists, and the checks on dm_community.csv.
 """
@@ -67,6 +68,11 @@ def check_tree():
     with open(os.path.join(REPO, 'datapackage.json'), encoding='utf-8') as fh: package = json.load(fh)
     if sorted(r['path'] for r in package['resources']) != ['codes/' + os.path.basename(p) for p in lists]:
         print('FAIL datapackage.json does not list exactly the files in codes/'); bad += 1
+    import build_datapackage
+    try: fresh = build_datapackage.package(REPO)
+    except KeyError as e: print(f'FAIL columns.json does not describe {e}'); bad += 1
+    else:
+        if fresh != package: print('FAIL datapackage.json is out of date: run python3 tools/build_datapackage.py'); bad += 1
     for path in lists:
         name = os.path.basename(path)
         with open(path, 'rb') as fh: raw = fh.read()
