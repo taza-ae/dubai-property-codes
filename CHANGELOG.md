@@ -3,6 +3,16 @@
 Each release recounts the code lists from a fresh download of the DLD files. A label is never edited by hand in
 `codes/`; corrections of our own columns are listed here with their date.
 
+## v1.1.2, 24 December 2026
+
+No code, label or count changed.
+
+- `datapackage.json` describes every list and every column, with its type. Before, it held only the file names.
+- Notes 5 and 6 on the community numbers corrected: five of the numbers missing from the map have a name in the building
+  register, not four, and the 411 named Ras Al Khor is only in that register, not on the map.
+- README: one of the 53 procedures, Property Evaluation, is in the valuation file only.
+- Checks of the lists, the links and the release number on every push.
+
 ## v1.1.1, 17 December 2026
 
 - First release archived on Zenodo, with a DOI. No change in the data.
