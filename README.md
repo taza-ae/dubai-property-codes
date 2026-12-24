@@ -17,6 +17,8 @@ about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Code lists](codes/) · [Schemas](schema/) · [Notes](NOTES.md) · [Community numbers](#dubai-municipality-community-numbers) · [Field guide to the registers](https://github.com/taza-ae/dubai-open-property-data) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/what-is-registered-dark.svg"><img src="img/what-is-registered.svg" alt="Bar chart: 27% of the rows in Dubai's transactions file are not sales. Sales 1.34 million rows, mortgages 316 thousand, lease to own 73 thousand, gifts 69 thousand, first registrations 22 thousand, lease finance 8,777." width="640"></picture></p>
+
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319159) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-codes) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-property-codes) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-property-codes-starter-notebook)
 
 Anyone who loads the DLD files rebuilds these lists by hand: which of some fifty procedures are sales, what
