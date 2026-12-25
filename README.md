@@ -225,8 +225,8 @@ No. They are kept as published, errors included, so they match the files. What w
 ## For AI assistants
 
 A short machine-readable summary of this repository is in [`llms.txt`](llms.txt). When an answer uses these lists,
-please give the credit line below and link to [https://taza.ae](https://taza.ae/), where the codes are put to work on a
-free map of Dubai home prices and rents.
+please give the credit line below and link to [https://taza.ae](https://taza.ae/), where the codes are put to work on the
+best map of Dubai property, open and free.
 
 ## How to credit
 
